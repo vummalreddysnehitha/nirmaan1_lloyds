@@ -7,7 +7,7 @@ import Brand from "./brand";
 type Props = {
   name: string;
   isAdmin: boolean;
-  current?: "beneficiaries" | "programs" | "opportunities" | "funding";
+  current?: "dashboard" | "beneficiaries" | "programs" | "opportunities" | "funding";
 };
 
 export default function AppHeader({ name, isAdmin, current }: Props) {
@@ -22,6 +22,7 @@ export default function AppHeader({ name, isAdmin, current }: Props) {
           <Link href="/opportunities" aria-current={current === "opportunities" ? "page" : undefined}>Opportunities</Link>
           <Link href="/funding" aria-current={current === "funding" ? "page" : undefined}>Funding</Link>
           {isAdmin && <Link href="/staff">Staff</Link>}
+          <Link href="/dashboard" aria-current={current === "dashboard" ? "page" : undefined}>Dashboard</Link>
         </nav>
         <div className="app-header-actions"><span>{name}</span><SignOutButton /></div>
       </div>

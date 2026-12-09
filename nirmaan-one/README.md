@@ -19,15 +19,40 @@ Organizations are tracked as beneficiaries in their own right; the example data
 does not imply a count of individuals served by each organization. Eligibility
 recommendations currently apply only to people and the skilling example rule.
 
-For beneficiary IDs and registration, apply this migration after creating the
-beneficiary table:
+Apply the program-city migration and optional fictional city seed after creating
+the program and enrollment tables:
+
+```powershell
+Get-Content -Raw .\scripts\program-cities.sql | docker exec -i nirmaan-postgres psql -v ON_ERROR_STOP=1 -U nirmaan -d nirmaan_db
+Get-Content -Raw .\scripts\seed-program-cities.sql | docker exec -i nirmaan-postgres psql -v ON_ERROR_STOP=1 -U nirmaan -d nirmaan_db
+```
+
+The migration refuses to create its unique index if duplicate active enrollments
+already exist; resolve those duplicates before applying it. Program-city examples
+are fictional and must not be treated as confirmed Nirmaan locations. Staff can
+add offered cities and enroll beneficiaries on the Programs page. City matching
+ignores case and surrounding spaces, and requires a recorded beneficiary city.
+An active enrollment cannot be duplicated; a later enrollment after completion is
+allowed. Existing enrollments are not altered when cities are configured. The
+skilling recommendation also requires the target program to be offered in the
+beneficiary's city. City input is not verified against an official registry.
+
+For beneficiary IDs and registration, apply these migrations in order after
+creating the beneficiary table:
 
 ```powershell
 Get-Content -Raw .\scripts\beneficiary-public-id.sql | docker exec -i nirmaan-postgres psql -v ON_ERROR_STOP=1 -U nirmaan -d nirmaan_db
+Get-Content -Raw .\scripts\beneficiary-creation-ids.sql | docker exec -i nirmaan-postgres psql -v ON_ERROR_STOP=1 -U nirmaan -d nirmaan_db
 ```
 
-PostgreSQL generates each unique `N-` ID from its existing numeric ID, preserving
-existing links and records. Signed-in staff can add people or organizations from
+PostgreSQL generates a unique ID such as `N-2026042` using the creation year in
+India and a random three-digit suffix (including leading zeroes). If all 1,000
+suffixes for a year are taken, the suffix expands to four or more digits.
+New creation timestamps come from the database system clock. Existing records did
+not have creation dates: the migration assigns fictional dates in 2022–2024 and
+marks them with `created_at_is_demo`; their ID years are fictional too. Existing
+public IDs change, but numeric links and relationships remain unchanged. Previously
+exported IDs will no longer match. Signed-in staff can add people or organizations from
 the beneficiary list. Check for duplicates first; registration does not merge or
 automatically detect them. New profiles are not automatically enrolled in a program.
 
@@ -48,6 +73,28 @@ Search can filter by city; the CSV download exports the current filters. Governm
 IDs and phone numbers are masked in the UI and CSV, not encrypted in the database.
 Use fictional data only; this demo lacks the safeguards required for real IDs.
 
+## Impact dashboard and placements
+
+Apply the placement schema and, optionally, fictional placement examples:
+
+```powershell
+Get-Content -Raw .\scripts\placement-outcomes.sql | docker exec -i nirmaan-postgres psql -v ON_ERROR_STOP=1 -U nirmaan -d nirmaan_db
+Get-Content -Raw .\scripts\seed-placement-examples.sql | docker exec -i nirmaan-postgres psql -v ON_ERROR_STOP=1 -U nirmaan -d nirmaan_db
+```
+
+Staff can record one placement outcome per person and enrollment on the beneficiary
+profile. The dashboard counts distinct people with recorded placements, not current
+employment, and counts active School Adoption and Skill Development enrollments as
+learning. Without a program filter, beneficiary totals include all registered
+people and organizations; with one, they include those enrolled in that program.
+City filters use the beneficiary's current city, not a historical location.
+Program funding is recorded spending from the shared pool, not donor attribution.
+The count of donors who have donated is organization-wide and does not change with
+filters. The donor chart shows each donor's share of recorded donations, not a
+donor's share of program spending. Column charts compare outcomes and program
+totals; the city chart shows the distribution of beneficiary records. Placement
+examples are explicitly marked fictional. Do not use real data.
+
 ## Funding dashboard
 
 Apply the funding schema once per database:
@@ -55,6 +102,18 @@ Apply the funding schema once per database:
 ```powershell
 Get-Content -Raw .\scripts\donor-funding.sql | docker exec -i nirmaan-postgres psql -v ON_ERROR_STOP=1 -U nirmaan -d nirmaan_db
 ```
+
+For a fictional demo with donors and spending in all four programs, first apply
+the program and beneficiary example seeds, then run:
+
+```powershell
+Get-Content -Raw .\scripts\seed-demo-funding.sql | docker exec -i nirmaan-postgres psql -v ON_ERROR_STOP=1 -U nirmaan -d nirmaan_db
+```
+
+The script adds a sample Skill Development enrollment for Meera and labels its
+donors and spending descriptions `[DEMO]`. Donation amounts enter the common
+pool; the script does not attribute spending to individual donors. Do not mix
+fictional records with real financial data.
 
 Donations are unrestricted and pooled in INR. The Funding dashboard records donors,
 their association dates, donations, and spending against a beneficiary's program

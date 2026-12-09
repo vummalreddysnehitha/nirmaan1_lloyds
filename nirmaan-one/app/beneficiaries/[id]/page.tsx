@@ -10,6 +10,7 @@ import { requireStaff } from "../../../lib/require-staff";
 import AppHeader from "../../components/app-header";
 import BeneficiaryDetails from "../../components/beneficiary-details";
 import { getBeneficiary } from "../../../lib/beneficiaries";
+import { recordPlacement } from "./placement-actions";
 
 type TimelineEvent = {
   event_date: string;
@@ -35,7 +36,7 @@ const messages: Record<string, string> = {
 
 type ProfileProps = {
   params: Promise<{ id: string }>;
-  searchParams: Promise<{ referral?: string; created?: string }>;
+  searchParams: Promise<{ referral?: string; created?: string; placement?: string }>;
 };
 
 export default function BeneficiaryProfile(props: ProfileProps) {
@@ -76,6 +77,17 @@ async function ProfileContent({
     [id]
   );
   const referrals = referralResult.rows;
+  const placements = await pool.query<{ id: string; enrollment_id: string; employer: string; job_title: string; placement_date: string; program: string; is_demo: boolean }>(
+    `SELECT po.id, po.enrollment_id, po.employer, po.job_title, to_char(po.placement_date, 'YYYY-MM-DD') AS placement_date, p.name AS program, po.is_demo
+     FROM placement_outcome po JOIN enrollment e ON e.id = po.enrollment_id JOIN program p ON p.id = e.program_id
+     WHERE e.beneficiary_id = $1 ORDER BY po.placement_date DESC, po.id DESC`, [id]
+  );
+  const enrollments = await pool.query<{ id: string; program: string; start_date: string }>(
+    `SELECT e.id, p.name AS program, to_char(e.start_date, 'YYYY-MM-DD') AS start_date
+     FROM enrollment e JOIN program p ON p.id = e.program_id WHERE e.beneficiary_id = $1
+     AND NOT EXISTS (SELECT 1 FROM placement_outcome po WHERE po.enrollment_id = e.id)
+     ORDER BY e.id DESC`, [id]
+  );
   const search = await searchParams;
   const messageKey = search.referral;
   const message = messageKey && Object.hasOwn(messages, messageKey) ? messages[messageKey] : null;
@@ -145,6 +157,37 @@ async function ProfileContent({
       </section>
       {search.created === "1" && <p role="status" className="mt-4 rounded border p-3">Beneficiary created successfully.</p>}
       {message && <p role="status" className="mt-4 rounded border p-3">{message}</p>}
+      {search.placement === "created" && <p role="status" className="mt-4 rounded border p-3">Placement recorded.</p>}
+      {search.placement === "invalid" && <p role="alert" className="mt-4 rounded border border-red-300 p-3">Enter a valid placement date, employer, job title and enrollment.</p>}
+      {search.placement === "not-created" && <p role="alert" className="mt-4 rounded border border-red-300 p-3">Placement could not be recorded: check the enrollment and date, or whether a placement already exists.</p>}
+
+      {beneficiary.beneficiary_kind === "person" && (
+        <section className="mt-8">
+          <h2 className="text-2xl font-semibold">Placement outcomes</h2>
+          <p className="muted mt-2 text-sm">Recorded placements are historical outcomes, not confirmation of current employment.</p>
+          {placements.rows.length ? <ul className="mt-4 space-y-3">{placements.rows.map((item) => (
+            <li key={item.id} className="panel panel-body">
+              <p className="font-semibold">{item.job_title} · {item.employer}{item.is_demo && " (fictional demo)"}</p>
+              <p className="muted mt-1 text-sm">{item.program} · {item.placement_date}</p>
+            </li>
+          ))}</ul> : <p className="muted mt-4">No placement recorded.</p>}
+          {enrollments.rows.length > 0 && (
+            <form action={recordPlacement.bind(null, id)} className="panel panel-body mt-4 max-w-xl space-y-3">
+              <h3 className="font-semibold">Record a placement</h3>
+              <label className="block text-sm">Program enrollment
+                <select name="enrollment_id" required defaultValue="" className="field mt-1">
+                  <option value="" disabled>Select enrollment</option>
+                  {enrollments.rows.map((e) => <option key={e.id} value={e.id}>{e.program} · started {e.start_date}</option>)}
+                </select>
+              </label>
+              <label className="block text-sm">Placement date<input type="date" name="placement_date" required className="field mt-1" /></label>
+              <label className="block text-sm">Employer<input name="employer" required maxLength={200} className="field mt-1" /></label>
+              <label className="block text-sm">Job title<input name="job_title" required maxLength={200} className="field mt-1" /></label>
+              <button className="button button-primary">Record placement</button>
+            </form>
+          )}
+        </section>
+      )}
 
       <section className="mt-8">
         <h2 className="text-2xl font-semibold">Potential next step</h2>
@@ -152,8 +195,8 @@ async function ProfileContent({
           <div className="mt-4 rounded border border-green-300 bg-green-50 p-4 text-green-950">
             <p className="font-semibold">Skill Development</p>
             <p className="mt-1">
-              This person is at least 18, completed School Adoption, and has
-              no recorded enrollment in Skill Development.
+              This person is at least 18, completed School Adoption, lives in
+              an offered city, and has no recorded enrollment in Skill Development.
             </p>
             <p className="mt-2 text-sm">
               Example rule only. A staff member must review eligibility before

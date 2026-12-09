@@ -11,6 +11,7 @@ export default function BeneficiaryDetails({ beneficiary }: { beneficiary: Detai
     ["Address", beneficiary.address],
     ["City", beneficiary.city],
     ["Country", beneficiary.country],
+    ["Interests / education background", beneficiary.interests_education],
   ];
   return (
     <dl className="mt-4 grid gap-2 text-sm">

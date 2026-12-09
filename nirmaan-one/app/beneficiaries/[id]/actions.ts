@@ -10,7 +10,7 @@ import { requireStaff } from "../../../lib/require-staff";
 
 const statuses = ["pending", "contacted", "accepted", "dismissed"] as const;
 const reason =
-  "Example rule: at least 18, completed School Adoption, and no recorded enrollment in Skill Development.";
+  "Example rule: at least 18, completed School Adoption, lives in an offered city, and has no recorded enrollment in Skill Development.";
 
 function profilePath(id: string) {
   return `/beneficiaries/${id}`;

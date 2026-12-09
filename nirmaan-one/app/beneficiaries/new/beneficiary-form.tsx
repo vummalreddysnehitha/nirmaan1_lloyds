@@ -14,6 +14,7 @@ export default function BeneficiaryForm() {
   const [address, setAddress] = useState("");
   const [city, setCity] = useState("");
   const [governmentId, setGovernmentId] = useState("");
+  const [interestsEducation, setInterestsEducation] = useState("");
 
   return (
     <form action={action} className="panel panel-body mt-6 max-w-xl space-y-4">
@@ -50,6 +51,9 @@ export default function BeneficiaryForm() {
       </label>
       <label className="block text-sm">Address (optional)
         <textarea name="address" value={address} onChange={(e) => setAddress(e.target.value)} maxLength={1000} rows={3} className="field mt-1" />
+      </label>
+      <label className="block text-sm">Interests / education background (optional)
+        <textarea name="interests_education" value={interestsEducation} onChange={(e) => setInterestsEducation(e.target.value)} maxLength={1000} rows={3} className="field mt-1" />
       </label>
       {state.error && <p role="alert" className="text-red-700">{state.error}</p>}
       <button disabled={pending} className="button button-primary disabled:opacity-50">

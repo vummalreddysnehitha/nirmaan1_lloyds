@@ -22,6 +22,7 @@ export async function createBeneficiary(_previous: FormState, data: FormData): P
   const address = field("address");
   const city = field("city");
   const governmentId = field("government_id");
+  const interestsEducation = field("interests_education");
   if (!name || name.length > 200 || !["person", "organization"].includes(kind)) {
     return { error: "Enter a name and select a valid beneficiary type." };
   }
@@ -39,16 +40,16 @@ export async function createBeneficiary(_previous: FormState, data: FormData): P
       return { error: "Enter a valid date of birth that is not in the future." };
     }
   }
-  if (phone.length > 30 || email.length > 255 || address.length > 1000 ||
+  if (phone.length > 30 || email.length > 255 || address.length > 1000 || interestsEducation.length > 1000 ||
       (email && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email))) {
     return { error: "Check the contact details and enter a valid email address." };
   }
 
   const result = await pool.query<{ id: string }>(
-    `INSERT INTO beneficiary (name, beneficiary_kind, organization_type, date_of_birth, phone, email, address, city, country, government_id)
-     VALUES ($1, $2, $3, $4, $5, $6, $7, $8, 'India', $9) RETURNING id`,
+    `INSERT INTO beneficiary (name, beneficiary_kind, organization_type, date_of_birth, phone, email, address, city, country, government_id, interests_education)
+     VALUES ($1, $2, $3, $4, $5, $6, $7, $8, 'India', $9, $10) RETURNING id`,
     [name, kind, kind === "organization" ? organizationType : null,
-      kind === "person" && dob ? dob : null, phone || null, email || null, address || null, city, governmentId]
+      kind === "person" && dob ? dob : null, phone || null, email || null, address || null, city, governmentId, interestsEducation || null]
   );
   revalidatePath("/beneficiaries");
   redirect(`/beneficiaries/${result.rows[0].id}?created=1`);

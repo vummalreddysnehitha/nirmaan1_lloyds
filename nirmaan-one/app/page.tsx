@@ -14,7 +14,7 @@ export default function Home() {
           <h1>Every journey<br /><em>matters.</em></h1>
           <p>Bring people, programs, and possibilities together. Follow every journey and find the next opportunity to make a difference.</p>
           <div className="hero-actions">
-            <Link href="/beneficiaries" className="button button-primary">Explore the platform <span aria-hidden="true">→</span></Link>
+            <Link href="/dashboard" className="button button-primary">Explore the platform <span aria-hidden="true">→</span></Link>
             <Link href="/programs" className="button button-outline">View programs</Link>
           </div>
         </div>

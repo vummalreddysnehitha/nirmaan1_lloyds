@@ -10,7 +10,7 @@ type Recommendation = {
 };
 
 export const skillingEligibilityReason =
-  "At least 18, completed School Adoption, and no recorded enrollment in Skill Development.";
+  "At least 18, completed School Adoption, lives in an offered city, and has no recorded enrollment in Skill Development.";
 
 export async function getSkillingRecommendations(pool: Pool, beneficiaryId?: string) {
   const result = await pool.query<Recommendation>(
@@ -30,6 +30,10 @@ export async function getSkillingRecommendations(pool: Pool, beneficiaryId?: str
       ) latest_referral ON true
       WHERE ($1::bigint IS NULL OR b.id = $1::bigint)
         AND b.beneficiary_kind = 'person'
+        AND EXISTS (
+          SELECT 1 FROM program_city pc
+          WHERE pc.program_id = target.id AND lower(trim(pc.city)) = lower(trim(b.city))
+        )
         AND b.date_of_birth <= CURRENT_DATE - INTERVAL '18 years'
         AND EXISTS (
           SELECT 1

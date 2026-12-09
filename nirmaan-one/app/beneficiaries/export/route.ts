@@ -17,11 +17,11 @@ export async function GET(request: Request) {
 
   const params = new URL(request.url).searchParams;
   const rows = await listBeneficiaries(params.get("q")?.trim() ?? "", params.get("city")?.trim() ?? "");
-  const headers = ["Beneficiary ID", "Name", "Type", "Organization type", "Date of birth", "Government ID (masked)", "ID is fictional demo", "Phone (masked)", "Email", "Address", "City", "Country"];
+  const headers = ["Beneficiary ID", "Name", "Type", "Organization type", "Date of birth", "Government ID (masked)", "ID is fictional demo", "Phone (masked)", "Email", "Address", "City", "Country", "Interests / education background"];
   const data = rows.map((row) => [
     row.public_id, row.name, row.beneficiary_kind, row.organization_type, row.date_of_birth,
     row.government_id_masked, row.government_id_is_demo ? "Yes" : "No",
-    row.phone_masked, row.email, row.address, row.city, row.country,
+    row.phone_masked, row.email, row.address, row.city, row.country, row.interests_education,
   ]);
   const csv = "\uFEFF" + [headers, ...data].map((row) => row.map(csvCell).join(",")).join("\r\n") + "\r\n";
   return new Response(csv, {
