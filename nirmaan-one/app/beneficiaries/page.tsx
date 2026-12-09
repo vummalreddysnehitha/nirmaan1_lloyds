@@ -40,11 +40,10 @@ async function BeneficiariesContent({ searchParams }: Props) {
         <span className="eyebrow">PEOPLE &amp; COMMUNITIES</span>
         <h1 className="page-title">Beneficiaries</h1>
         <p className="page-intro">A connected view of the people and organizations supported across our programs.</p>
-        <Link href="/beneficiaries/new" className="button button-primary mt-5">Add beneficiary</Link>
-        <Link href={`/beneficiaries/export?${exportParams}`} className="button button-outline mt-5 ml-2">Download CSV</Link>
+        <Link href={`/beneficiaries/export?${exportParams}`} className="button button-outline mt-5">Download CSV</Link>
         <form className="mt-8 flex max-w-xl flex-wrap gap-2" action="/beneficiaries">
           <label htmlFor="search" className="sr-only">Search beneficiaries by name or ID</label>
-          <input id="search" name="q" defaultValue={q} placeholder="Search by name or ID" className="field flex-1" />
+          <input id="search" name="q" defaultValue={q} placeholder="Search by Name or ID" className="field flex-1" />
           <label htmlFor="city" className="sr-only">Filter by city</label>
           <select id="city" name="city" defaultValue={city} className="field flex-1">
             <option value="">All cities</option>
@@ -58,18 +57,32 @@ async function BeneficiariesContent({ searchParams }: Props) {
         {beneficiaries.length === 0 ? (
           <div className="panel panel-body muted">No beneficiaries found.</div>
         ) : (
-          <ul className="card-grid">
+          <ul className="beneficiary-grid">
             {beneficiaries.map((beneficiary) => (
-              <li key={beneficiary.id} className="panel panel-body">
+              <li key={beneficiary.id} className="panel beneficiary-card">
                 <span className="pill">{beneficiary.beneficiary_kind === "person" ? "Person" : beneficiary.organization_type ?? "Organization"}</span>
-                <h2 className="mt-4 text-lg font-bold"><Link href={`/beneficiaries/${beneficiary.id}`} className="text-link">{beneficiary.name}</Link></h2>
-                <BeneficiaryDetails beneficiary={beneficiary} />
-                {recommendedIds.has(beneficiary.id) && <p className="mt-4 text-sm text-green-800">Potential next step: Skill Development</p>}
-                <Link href={`/beneficiaries/${beneficiary.id}`} className="text-link mt-5 inline-block text-sm">View journey →</Link>
+                <h2 className="mt-3 text-base font-bold leading-snug"><Link href={`/beneficiaries/${beneficiary.id}`} className="text-link">{beneficiary.name}</Link></h2>
+                <BeneficiaryDetails beneficiary={beneficiary} fields="summary" />
+                <details className="card-more">
+                  <summary aria-label={`More details for ${beneficiary.name}`}>
+                    <span className="card-more-icon" aria-hidden="true">
+                      <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="m5 8 5 5 5-5" /></svg>
+                    </span>
+                  </summary>
+                  <BeneficiaryDetails beneficiary={beneficiary} fields="more" />
+                  {recommendedIds.has(beneficiary.id) && <p className="mt-4 text-sm text-green-800">Potential next step: Skill Development</p>}
+                  <Link href={`/beneficiaries/${beneficiary.id}`} className="text-link mt-4 inline-block text-sm">View journey →</Link>
+                </details>
               </li>
             ))}
           </ul>
         )}
+        <Link href="/beneficiaries/new" className="fab">
+          <span className="fab-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round"><path d="M12 5v14M5 12h14" /></svg>
+          </span>
+          <span className="fab-label">Add beneficiary</span>
+        </Link>
       </main>
     </>
   );

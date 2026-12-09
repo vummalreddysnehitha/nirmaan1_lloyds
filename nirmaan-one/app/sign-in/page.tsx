@@ -3,7 +3,8 @@
 import { useState } from "react";
 import { useRouter } from "next/navigation";
 import { authClient } from "@/lib/auth-client";
-import Brand from "../components/brand";
+import SiteHeader from "../components/site-header";
+import SiteFooter from "../components/site-footer";
 
 export default function SignInPage() {
   const router = useRouter();
@@ -35,47 +36,51 @@ export default function SignInPage() {
   }
 
   return (
-    <main className="mx-auto w-full max-w-md px-6 py-16">
-      <Brand />
-      <div className="panel panel-body mt-10">
-      <span className="eyebrow">WELCOME BACK</span>
-      <h1 className="page-title">Staff sign-in</h1>
-      <p className="page-intro text-sm">Sign in to continue to your workspace.</p>
+    <div className="auth-page">
+      <div className="landing"><SiteHeader current="sign-in" /></div>
+      <main className="auth-main">
+        <div className="auth-dots left" aria-hidden="true" />
+        <div className="auth-dots right" aria-hidden="true" />
+        <div className="auth-card">
+          <h1>Sign In</h1>
+          <p className="auth-sub">Staff sign-in. Sign in to continue to your workspace.</p>
 
-      <form onSubmit={handleSubmit} className="mt-6 space-y-4">
-        <label className="block">
-          Email
-          <input
-            type="email"
-            value={email}
-            onChange={(event) => setEmail(event.target.value)}
-            required
-            className="field mt-1"
-          />
-        </label>
+          <form onSubmit={handleSubmit} className="mt-10 space-y-6">
+            <label className="auth-label">
+              Email
+              <input
+                type="email"
+                value={email}
+                onChange={(event) => setEmail(event.target.value)}
+                required
+                className="field"
+              />
+            </label>
 
-        <label className="block">
-          Password
-          <input
-            type="password"
-            value={password}
-            onChange={(event) => setPassword(event.target.value)}
-            required
-            className="field mt-1"
-          />
-        </label>
+            <label className="auth-label">
+              Password
+              <input
+                type="password"
+                value={password}
+                onChange={(event) => setPassword(event.target.value)}
+                required
+                className="field"
+              />
+            </label>
 
-        {error && <p role="alert" className="text-red-700">{error}</p>}
+            {error && <p role="alert" className="text-red-700">{error}</p>}
 
-        <button
-          type="submit"
-          disabled={loading}
-          className="button button-primary w-full disabled:opacity-50"
-        >
-          {loading ? "Signing in..." : "Sign in"}
-        </button>
-      </form>
-      </div>
-    </main>
+            <button
+              type="submit"
+              disabled={loading}
+              className="button button-primary auth-submit mt-4 disabled:opacity-50"
+            >
+              {loading ? "Signing in..." : "Sign in"}
+            </button>
+          </form>
+        </div>
+      </main>
+      <SiteFooter />
+    </div>
   );
 }

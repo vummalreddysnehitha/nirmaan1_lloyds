@@ -11,13 +11,34 @@ import AppHeader from "../../components/app-header";
 import BeneficiaryDetails from "../../components/beneficiary-details";
 import { getBeneficiary } from "../../../lib/beneficiaries";
 import { recordPlacement } from "./placement-actions";
+import { completeEnrollment } from "./enrollment-actions";
 
 type TimelineEvent = {
   event_date: string;
   program_name: string;
   area_name: string | null;
   description: string;
+  event_kind: "enrolled" | "exited" | "milestone";
+  status: string | null;
 };
+
+function formatDate(value: string) {
+  const [year, month, day] = value.split("-");
+  return year && month && day ? `${day}/${month}/${year}` : value;
+}
+
+function titleCase(value: string) {
+  return value.trim().replace(/[_-]+/g, " ").replace(/\b\w/g, (c) => c.toUpperCase());
+}
+
+function timelineBadge(event: TimelineEvent): { label: string; tone: string } {
+  if (event.event_kind === "enrolled") return { label: "Enrolled", tone: "badge-blue" };
+  if (event.event_kind === "milestone") return { label: "Milestone", tone: "badge-violet" };
+  const status = (event.status ?? "").trim().toLowerCase();
+  if (status === "completed") return { label: "Completed", tone: "badge-green" };
+  if (["dropped", "dropped out", "withdrawn", "failed"].includes(status)) return { label: titleCase(status), tone: "badge-red" };
+  return { label: status ? titleCase(status) : "Exited", tone: "badge-gray" };
+}
 
 type Referral = {
   id: string;
@@ -36,7 +57,7 @@ const messages: Record<string, string> = {
 
 type ProfileProps = {
   params: Promise<{ id: string }>;
-  searchParams: Promise<{ referral?: string; created?: string; placement?: string }>;
+  searchParams: Promise<{ referral?: string; created?: string; placement?: string; enrollment?: string }>;
 };
 
 export default function BeneficiaryProfile(props: ProfileProps) {
@@ -88,6 +109,13 @@ async function ProfileContent({
      AND NOT EXISTS (SELECT 1 FROM placement_outcome po WHERE po.enrollment_id = e.id)
      ORDER BY e.id DESC`, [id]
   );
+  const activeEnrollments = await pool.query<{ id: string; program: string; start_date: string }>(
+    `SELECT e.id, p.name AS program, to_char(e.start_date, 'YYYY-MM-DD') AS start_date
+     FROM enrollment e JOIN program p ON p.id = e.program_id
+     WHERE e.beneficiary_id = $1 AND lower(trim(e.status)) = 'active'
+     ORDER BY e.start_date DESC, e.id DESC`, [id]
+  );
+  const today = new Date().toISOString().slice(0, 10);
   const search = await searchParams;
   const messageKey = search.referral;
   const message = messageKey && Object.hasOwn(messages, messageKey) ? messages[messageKey] : null;
@@ -98,13 +126,17 @@ async function ProfileContent({
         TO_CHAR(event_date, 'YYYY-MM-DD') AS event_date,
         program_name,
         area_name,
-        description
+        description,
+        event_kind,
+        status
       FROM (
         SELECT
           e.start_date AS event_date,
           p.name AS program_name,
           a.name AS area_name,
-          'Enrolled in program' AS description
+          'Enrolled in program' AS description,
+          'enrolled' AS event_kind,
+          e.status AS status
         FROM enrollment e
         JOIN program p ON p.id = e.program_id
         LEFT JOIN program_area a ON a.id = p.area_id
@@ -116,7 +148,9 @@ async function ProfileContent({
           e.exit_date AS event_date,
           p.name AS program_name,
           a.name AS area_name,
-          'Exited program; current status: ' || e.status AS description
+          'Exited program; current status: ' || e.status AS description,
+          'exited' AS event_kind,
+          e.status AS status
         FROM enrollment e
         JOIN program p ON p.id = e.program_id
         LEFT JOIN program_area a ON a.id = p.area_id
@@ -129,7 +163,9 @@ async function ProfileContent({
           m.milestone_date AS event_date,
           p.name AS program_name,
           a.name AS area_name,
-          m.description AS description
+          m.description AS description,
+          'milestone' AS event_kind,
+          NULL AS status
         FROM milestone m
         JOIN enrollment e ON e.id = m.enrollment_id
         JOIN program p ON p.id = e.program_id
@@ -158,6 +194,9 @@ async function ProfileContent({
       {search.created === "1" && <p role="status" className="mt-4 rounded border p-3">Beneficiary created successfully.</p>}
       {message && <p role="status" className="mt-4 rounded border p-3">{message}</p>}
       {search.placement === "created" && <p role="status" className="mt-4 rounded border p-3">Placement recorded.</p>}
+      {search.enrollment === "completed" && <p role="status" className="mt-4 rounded border p-3">Enrollment marked as completed.</p>}
+      {search.enrollment === "invalid" && <p role="alert" className="mt-4 rounded border border-red-300 p-3">Enter a valid completion date that is not in the future.</p>}
+      {search.enrollment === "not-completed" && <p role="alert" className="mt-4 rounded border border-red-300 p-3">The enrollment could not be completed: it may already be closed, or the date is before its start date.</p>}
       {search.placement === "invalid" && <p role="alert" className="mt-4 rounded border border-red-300 p-3">Enter a valid placement date, employer, job title and enrollment.</p>}
       {search.placement === "not-created" && <p role="alert" className="mt-4 rounded border border-red-300 p-3">Placement could not be recorded: check the enrollment and date, or whether a placement already exists.</p>}
 
@@ -252,27 +291,69 @@ async function ProfileContent({
         )}
       </section>
 
-      <h2 className="mt-8 text-2xl font-semibold">Program timeline</h2>
+      <section className="mt-8">
+        <h2 className="text-2xl font-semibold">Active enrollments</h2>
+        <p className="muted mt-2 text-sm">Marking an enrollment completed adds it to the timeline and makes the person appear on the Opportunities page with suggested next courses.</p>
+        {activeEnrollments.rows.length === 0 ? (
+          <p className="muted mt-4">No active enrollments.</p>
+        ) : (
+          <ul className="mt-4 space-y-3">
+            {activeEnrollments.rows.map((enrollment) => (
+              <li key={enrollment.id} className="panel panel-body flex flex-wrap items-end justify-between gap-4">
+                <div>
+                  <p className="font-semibold">{enrollment.program}</p>
+                  <p className="muted mt-1 text-sm">Started {enrollment.start_date}</p>
+                </div>
+                <form action={completeEnrollment.bind(null, id)} className="flex flex-wrap items-end gap-3">
+                  <input type="hidden" name="enrollment_id" value={enrollment.id} />
+                  <label className="text-sm">Completed on
+                    <input type="date" name="completed_on" required min={enrollment.start_date} max={today} defaultValue={today} className="field mt-1" />
+                  </label>
+                  <button className="button button-outline">Mark completed</button>
+                </form>
+              </li>
+            ))}
+          </ul>
+        )}
+      </section>
 
-      {timelineResult.rows.length === 0 ? (
-        <p className="mt-4 text-gray-600">
-          No enrollments or milestones recorded yet.
-        </p>
-      ) : (
-        <ol className="mt-4 space-y-4">
-          {timelineResult.rows.map((event, index) => (
-            <li
-              key={`${event.event_date}-${event.program_name}-${index}`}
-              className="panel panel-body"
-            >
-              <p className="text-sm text-gray-600">{event.event_date}</p>
-              <p className="mt-1 font-semibold">{event.program_name}</p>
-              {event.area_name && <p className="text-sm text-gray-600">{event.area_name}</p>}
-              <p>{event.description}</p>
-            </li>
-          ))}
-        </ol>
-      )}
+      <section className="timeline-card mt-8" aria-labelledby="timeline-title">
+        <h2 id="timeline-title" className="timeline-heading">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+            <path d="m12 3 9 5-9 5-9-5 9-5z" /><path d="m3 13 9 5 9-5" /><path d="m3 17.5 9 5 9-5" />
+          </svg>
+          Program timeline
+        </h2>
+
+        {timelineResult.rows.length === 0 ? (
+          <p className="muted mt-4">No enrollments or milestones recorded yet.</p>
+        ) : (
+          <ol className="timeline">
+            {timelineResult.rows.map((event, index) => {
+              const badge = timelineBadge(event);
+              const title = event.event_kind === "enrolled"
+                ? `Enrolled: ${event.program_name}`
+                : event.event_kind === "exited"
+                  ? `Exited: ${event.program_name}`
+                  : event.description;
+              const detail = event.event_kind === "milestone"
+                ? [event.program_name, event.area_name].filter(Boolean).join(" • ")
+                : event.area_name ?? "Program area not recorded";
+              return (
+                <li key={`${event.event_date}-${event.program_name}-${index}`} className="timeline-item">
+                  <span className="timeline-dot" aria-hidden="true" />
+                  <div className="timeline-content">
+                    <p className="timeline-title">{title}</p>
+                    <p className="timeline-detail">{detail}</p>
+                    <p className="timeline-date"><time dateTime={event.event_date}>{formatDate(event.event_date)}</time></p>
+                  </div>
+                  <span className={`timeline-badge ${badge.tone}`}>{badge.label}</span>
+                </li>
+              );
+            })}
+          </ol>
+        )}
+      </section>
     </main>
     </>
   );

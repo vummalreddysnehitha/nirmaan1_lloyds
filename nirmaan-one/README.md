@@ -148,6 +148,27 @@ Get-Content -Raw .\scripts\referral-index.sql | docker exec -i nirmaan-postgres 
 The command fails if the database already contains duplicate active referrals; resolve
 them before applying the index.
 
+## Course suggestions (Opportunities)
+
+Apply this migration after `program-areas.sql` and `program-cities.sql`. It adds the 22
+Nirmaan Skills courses as programs (area "Nirmaan Skills courses") with the cities that
+have a published centre, and optional beneficiary fields for gender, education level and
+STEM background. It does not change existing rows and can be rerun:
+
+```powershell
+Get-Content -Raw .\scripts\course-suggestions.sql | docker exec -i nirmaan-postgres psql -v ON_ERROR_STOP=1 -U nirmaan -d nirmaan_db
+```
+
+The Opportunities page lists people with a completed enrollment and the courses they may
+qualify for next; the wand button at the bottom right searches anyone by name or ID.
+Staff mark an enrollment completed on the beneficiary profile. Suggestions come from the
+rule-based engine in `lib/course-suggestions/` (rules in `ruleset.js`, centres in
+`offerings.json`, a snapshot of nirmaanskills.org from December 2026; regenerate it with
+`node lib/course-suggestions/source/build-offerings.mjs`). Missing details make a course
+"conditional", never excluded. Rules for GDA, MLT and Food & Beverage are assumed and need
+confirmation by the program team. No published course accepts people over 45; they get a
+counselling note. Suggestions are not referrals: staff review each one.
+
 ## Staff accounts
 
 Sign in as an admin and choose **Create staff account** on the beneficiary list. New

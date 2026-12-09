@@ -15,6 +15,9 @@ export type BeneficiaryDetails = {
   city: string | null;
   country: string | null;
   interests_education: string | null;
+  gender: string | null;
+  education_level: string | null;
+  is_stem: boolean | null;
 };
 
 const columns = `id, public_id, name, beneficiary_kind, organization_type,
@@ -25,7 +28,8 @@ const columns = `id, public_id, name, beneficiary_kind, organization_type,
             || right(regexp_replace(phone, '[^0-9]', '', 'g'), 2) END AS phone_masked,
   CASE WHEN government_id IS NULL THEN NULL
        ELSE repeat('*', length(government_id) - 2) || right(government_id, 2) END AS government_id_masked,
-  government_id_is_demo, email, address, city, country, interests_education`;
+  government_id_is_demo, email, address, city, country, interests_education,
+  gender, education_level, is_stem`;
 
 export async function listBeneficiaries(q: string, city: string) {
   const result = await pool.query<BeneficiaryDetails>(

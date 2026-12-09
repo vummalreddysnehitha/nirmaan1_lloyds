@@ -2,14 +2,13 @@ import { Suspense } from "react";
 import Link from "next/link";
 import { pool } from "@/lib/db";
 import { requireStaff } from "@/lib/require-staff";
-import { formatMoney as money, getFundingSummary } from "@/lib/funding";
+import { formatMoney as money, getFundingSummary, getProgramSpending } from "@/lib/funding";
 import AppHeader from "../components/app-header";
 import { addDonor, addDonation, addSpending } from "./actions";
 
 type Props = { searchParams: Promise<{ message?: string }> };
 type Donor = { id: string; name: string; since: string; total: string };
 type Totals = { beneficiaries: string };
-type ProgramSpending = { id: string; name: string; area: string | null; spent: string; beneficiaries: string };
 type Spending = { id: string; beneficiary_id: string; beneficiary: string; program: string; amount: string; spent_on: string; description: string };
 type Enrollment = { id: string; beneficiary: string; program: string; start_date: string; exit_date: string | null };
 
@@ -37,11 +36,7 @@ async function FundingContent({ searchParams }: Props) {
     pool.query<Totals>(`SELECT count(DISTINCT e.beneficiary_id)::text AS beneficiaries
       FROM program_spending s JOIN enrollment e ON e.id = s.enrollment_id`),
     getFundingSummary(),
-    pool.query<ProgramSpending>(`SELECT p.id, p.name, a.name AS area, COALESCE(sum(s.amount), 0)::text AS spent,
-      count(DISTINCT CASE WHEN s.id IS NOT NULL THEN e.beneficiary_id END)::text AS beneficiaries
-      FROM program p LEFT JOIN program_area a ON a.id = p.area_id
-      LEFT JOIN enrollment e ON e.program_id = p.id LEFT JOIN program_spending s ON s.enrollment_id = e.id
-      GROUP BY p.id, a.name ORDER BY a.name NULLS LAST, p.name`),
+    getProgramSpending(),
     pool.query<Spending>(`SELECT s.id, b.id AS beneficiary_id, b.name AS beneficiary, p.name AS program, s.amount::text,
       to_char(s.spent_on, 'YYYY-MM-DD') AS spent_on, s.description
       FROM program_spending s JOIN enrollment e ON e.id = s.enrollment_id
@@ -89,8 +84,14 @@ async function FundingContent({ searchParams }: Props) {
         </section>
 
         <section className="mt-10">
-          <h2 className="text-2xl font-bold">Spending by program</h2>
-          <ul className="card-grid mt-4">{programs.rows.map((p) => (
+          <div className="flex flex-wrap items-center gap-3">
+            <h2 className="text-2xl font-bold">Spending by program</h2>
+            <Link href="/funding/spending" className="arrow-link" aria-label={`View spending for all ${programs.length} programs`} title="View all program spending">
+              <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M4 10h12M11 5l5 5-5 5" /></svg>
+            </Link>
+          </div>
+          <p className="muted mt-2 text-sm">Top {Math.min(6, programs.length)} of {programs.length} programs by recorded spending.</p>
+          <ul className="card-grid mt-4">{programs.slice(0, 6).map((p) => (
             <li key={p.id} className="panel panel-body">
               {p.area && <span className="pill">{p.area}</span>}
               <h3 className="mt-3 font-bold">{p.name}</h3>

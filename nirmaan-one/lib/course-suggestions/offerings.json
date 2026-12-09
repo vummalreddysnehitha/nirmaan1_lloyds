@@ -1,0 +1,2192 @@
+[
+ {
+  "courseId": "investment_finance",
+  "courseCode": "FL-0525",
+  "courseName": "Financial Literacy",
+  "city": "Bengaluru",
+  "location": "Bommanahalli",
+  "centerCode": "0525",
+  "eligibilityText": "18 to 28",
+  "femaleOnly": false
+ },
+ {
+  "courseId": "investment_finance",
+  "courseCode": "IM-0525",
+  "courseName": "Investment Management",
+  "city": "Bengaluru",
+  "location": "Bommanahalli",
+  "centerCode": "0525",
+  "eligibilityText": "18 to 28",
+  "femaleOnly": false
+ },
+ {
+  "courseId": "digital_skills",
+  "courseCode": "DIS-0525",
+  "courseName": "Digital Skills",
+  "city": "Bengaluru",
+  "location": "Bommanahalli",
+  "centerCode": "0525",
+  "eligibilityText": "18 to 28 years",
+  "femaleOnly": false
+ },
+ {
+  "courseId": "painting",
+  "courseCode": "PATA-0565",
+  "courseName": "Painting",
+  "city": "Hyderabad",
+  "location": "Borabanda",
+  "centerCode": "0565",
+  "eligibilityText": "18-45",
+  "femaleOnly": false
+ },
+ {
+  "courseId": "ai_ml",
+  "courseCode": "AI&ML-0641",
+  "courseName": "Artificial Intelligence And Machine Learning With Python",
+  "city": "Wargal",
+  "location": "Wargal",
+  "centerCode": "0641",
+  "eligibilityText": "BSC(MSDS),BSC(AI-ML)",
+  "femaleOnly": false
+ },
+ {
+  "courseId": "beautician",
+  "courseCode": "BN 04-0639",
+  "courseName": "Beautician 4",
+  "city": "Hyderabad",
+  "location": "FatheNagar",
+  "centerCode": "0639",
+  "eligibilityText": "Illiterate to literate",
+  "femaleOnly": false
+ },
+ {
+  "courseId": "tailoring",
+  "courseCode": "TL 04-0639",
+  "courseName": "Tailoring Vtc 4",
+  "city": "Hyderabad",
+  "location": "FatheNagar",
+  "centerCode": "0639",
+  "eligibilityText": "literate and semi literate and uneducated",
+  "femaleOnly": false
+ },
+ {
+  "courseId": "painting",
+  "courseCode": "PATM-0565",
+  "courseName": "Painting",
+  "city": "Hyderabad",
+  "location": "Borabanda",
+  "centerCode": "0565",
+  "eligibilityText": "18-40",
+  "femaleOnly": false
+ },
+ {
+  "courseId": "impact_hiring",
+  "courseCode": "HUB-0646",
+  "courseName": "Impact Hiring-hub",
+  "city": "Uttar Pradesh",
+  "location": "Uttar Pradesh - Job Drive",
+  "centerCode": "0646",
+  "eligibilityText": "10th to Graduation",
+  "femaleOnly": false
+ },
+ {
+  "courseId": "tailoring",
+  "courseCode": "TAIL-0643",
+  "courseName": "Advance Tailoring",
+  "city": "Pune",
+  "location": "Pune",
+  "centerCode": "0643",
+  "eligibilityText": "Students Beginners Career Changers Economically Disadvantaged People",
+  "femaleOnly": false
+ },
+ {
+  "courseId": "ites",
+  "courseCode": "ITES-0612",
+  "courseName": "Information Technology Enabled Service",
+  "city": "Raipur",
+  "location": "Raipur",
+  "centerCode": "0612",
+  "eligibilityText": "10+2, Diploma",
+  "femaleOnly": false
+ },
+ {
+  "courseId": "bfsi",
+  "courseCode": "BFSI-0612",
+  "courseName": "Banking, Financial Services, And Insurance",
+  "city": "Raipur",
+  "location": "Raipur",
+  "centerCode": "0612",
+  "eligibilityText": "GRADUATE AND UNDER GRADUATE FINAL YEAR STUDENTS",
+  "femaleOnly": false
+ },
+ {
+  "courseId": "employability",
+  "courseCode": "IH-0631",
+  "courseName": "Employability Skills",
+  "city": "Rajkot",
+  "location": "Rajkot",
+  "centerCode": "0631",
+  "eligibilityText": "SSC, Inter, Any Graduate, Post Graduate",
+  "femaleOnly": false
+ },
+ {
+  "courseId": "impact_hiring",
+  "courseCode": "ITI-0646",
+  "courseName": "Impact Hiring",
+  "city": "Uttar Pradesh",
+  "location": "Uttar Pradesh - Job Drive",
+  "centerCode": "0646",
+  "eligibilityText": "10th,12th,ITI & 18+",
+  "femaleOnly": false
+ },
+ {
+  "courseId": "impact_hiring",
+  "courseCode": "JD-0651",
+  "courseName": "Job Drive",
+  "city": "Ncr",
+  "location": "Ncr - Job Drive",
+  "centerCode": "0651",
+  "eligibilityText": "SSC pass",
+  "femaleOnly": false
+ },
+ {
+  "courseId": "impact_hiring",
+  "courseCode": "JD-0650",
+  "courseName": "Job Drive",
+  "city": "Maharashtra",
+  "location": "Maharashtra - Job Drive",
+  "centerCode": "0650",
+  "eligibilityText": "SSC pass",
+  "femaleOnly": false
+ },
+ {
+  "courseId": "impact_hiring",
+  "courseCode": "JD-0649",
+  "courseName": "Job Drive",
+  "city": "Kerala",
+  "location": "Kerala - Job Drive",
+  "centerCode": "0649",
+  "eligibilityText": "SSC pass",
+  "femaleOnly": false
+ },
+ {
+  "courseId": "impact_hiring",
+  "courseCode": "JD-0648",
+  "courseName": "Job Drive",
+  "city": "Bengaluru",
+  "location": "Bengaluru - Job Drive",
+  "centerCode": "0648",
+  "eligibilityText": "SSC pass",
+  "femaleOnly": false
+ },
+ {
+  "courseId": "impact_hiring",
+  "courseCode": "JD-0647",
+  "courseName": "Job Drive",
+  "city": "Gujarat",
+  "location": "Gujarat - Job Drive",
+  "centerCode": "0647",
+  "eligibilityText": "SSC pass",
+  "femaleOnly": false
+ },
+ {
+  "courseId": "impact_hiring",
+  "courseCode": "JD-0645",
+  "courseName": "Job Drive",
+  "city": "Tamil Nadu",
+  "location": "Tamil Nadu - Job Drive",
+  "centerCode": "0645",
+  "eligibilityText": "SSC pass",
+  "femaleOnly": false
+ },
+ {
+  "courseId": "ites",
+  "courseCode": "ITES-0519",
+  "courseName": "Information Technology Enabled Services",
+  "city": "Hyderabad",
+  "location": "Ameerpet",
+  "centerCode": "0519",
+  "eligibilityText": "Intermediate & Above",
+  "femaleOnly": false
+ },
+ {
+  "courseId": "impact_hiring",
+  "courseCode": "JD-0644",
+  "courseName": "Job Drive",
+  "city": "Hyderabad",
+  "location": "Hyderabad - Job Drive",
+  "centerCode": "0644",
+  "eligibilityText": "SSC pass",
+  "femaleOnly": false
+ },
+ {
+  "courseId": "tailoring",
+  "courseCode": "TL 03-0639",
+  "courseName": "Tailoring Vtc 3",
+  "city": "Hyderabad",
+  "location": "FatheNagar",
+  "centerCode": "0639",
+  "eligibilityText": "18-40 YRS",
+  "femaleOnly": false
+ },
+ {
+  "courseId": "beautician",
+  "courseCode": "BN 03-0639",
+  "courseName": "Beautician Vtc 3",
+  "city": "Hyderabad",
+  "location": "FatheNagar",
+  "centerCode": "0639",
+  "eligibilityText": "illeterate - Graduation",
+  "femaleOnly": false
+ },
+ {
+  "courseId": "impact_hiring",
+  "courseCode": "IMPAC-0626",
+  "courseName": "Impact Hiring",
+  "city": "Mumbai Metropolitan Region",
+  "location": "Beewandi",
+  "centerCode": "0626",
+  "eligibilityText": "SSC & HSC",
+  "femaleOnly": false
+ },
+ {
+  "courseId": "retail_sales",
+  "courseCode": "RSAEC-0642",
+  "courseName": "Retail Sales Associate & E-commerce",
+  "city": "Ncr",
+  "location": "Delhi",
+  "centerCode": "0642",
+  "eligibilityText": "18-35",
+  "femaleOnly": false
+ },
+ {
+  "courseId": "ites",
+  "courseCode": "ITES-0642",
+  "courseName": "Information Technology Enabled Services",
+  "city": "Ncr",
+  "location": "Delhi",
+  "centerCode": "0642",
+  "eligibilityText": "18-35",
+  "femaleOnly": false
+ },
+ {
+  "courseId": "tally_gst",
+  "courseCode": "TALLY-0531",
+  "courseName": "Tally-prime",
+  "city": "Hyderabad",
+  "location": "Mehdipatnam",
+  "centerCode": "0531",
+  "eligibilityText": "Degree,PG",
+  "femaleOnly": false
+ },
+ {
+  "courseId": "impact_hiring",
+  "courseCode": "IMP-0604",
+  "courseName": "Impact Hiring",
+  "city": "Chandigarh",
+  "location": "Chandigarh",
+  "centerCode": "0604",
+  "eligibilityText": "Age 18 to 35 years Minimum 10th to Graduation",
+  "femaleOnly": false
+ },
+ {
+  "courseId": "ai_ml",
+  "courseCode": "AI&DS-0641",
+  "courseName": "Artificial Intelligence And Data Science With Python",
+  "city": "Wargal",
+  "location": "Wargal",
+  "centerCode": "0641",
+  "eligibilityText": "",
+  "femaleOnly": false
+ },
+ {
+  "courseId": "ai_ml",
+  "courseCode": "AI-0640",
+  "courseName": "Artificial Intelligence & Gen Ai",
+  "city": "Ahmedabad",
+  "location": "Ahmedabad",
+  "centerCode": "0640",
+  "eligibilityText": "12th pass",
+  "femaleOnly": false
+ },
+ {
+  "courseId": "ites",
+  "courseCode": "ITES-0609",
+  "courseName": "It Enabled Services",
+  "city": "Lucknow",
+  "location": "Lucknow",
+  "centerCode": "0609",
+  "eligibilityText": "10th to Graduate",
+  "femaleOnly": false
+ },
+ {
+  "courseId": "bfsi",
+  "courseCode": "BFSI-0609",
+  "courseName": "Banking Finance Services & Insurance",
+  "city": "Lucknow",
+  "location": "Lucknow",
+  "centerCode": "0609",
+  "eligibilityText": "10th to Graduate",
+  "femaleOnly": false
+ },
+ {
+  "courseId": "ai_ml",
+  "courseCode": "AI-0641",
+  "courseName": "Python Programming With Pandas And Ai Applications",
+  "city": "Wargal",
+  "location": "Wargal",
+  "centerCode": "0641",
+  "eligibilityText": "",
+  "femaleOnly": false
+ },
+ {
+  "courseId": "impact_hiring",
+  "courseCode": "IMPAC-0612",
+  "courseName": "Impact Hiring",
+  "city": "Raipur",
+  "location": "Raipur",
+  "centerCode": "0612",
+  "eligibilityText": "10th, 12th and Graduate Students",
+  "femaleOnly": false
+ },
+ {
+  "courseId": "tally_gst",
+  "courseCode": "TP-0608",
+  "courseName": "Tally Prime With Gst",
+  "city": "Surat",
+  "location": "Surat",
+  "centerCode": "0608",
+  "eligibilityText": "18 to 28 years 12th Pass",
+  "femaleOnly": false
+ },
+ {
+  "courseId": "tally_gst",
+  "courseCode": "TALLY-0640",
+  "courseName": "Tally Pro With Gst",
+  "city": "Ahmedabad",
+  "location": "Ahmedabad",
+  "centerCode": "0640",
+  "eligibilityText": "Age: 18 to 30 Years Minimum 12th Pass",
+  "femaleOnly": false
+ },
+ {
+  "courseId": "data_analytics",
+  "courseCode": "DA-0640",
+  "courseName": "Data Analytics",
+  "city": "Ahmedabad",
+  "location": "Ahmedabad",
+  "centerCode": "0640",
+  "eligibilityText": "Age 18 to 30 Years Minimum 12th Pass",
+  "femaleOnly": false
+ },
+ {
+  "courseId": "employability",
+  "courseCode": "ES-0638",
+  "courseName": "Employability Skills",
+  "city": "Hyderabad",
+  "location": "Madhuranagar",
+  "centerCode": "0638",
+  "eligibilityText": "Any Degree & B.Tech",
+  "femaleOnly": false
+ },
+ {
+  "courseId": "beautician",
+  "courseCode": "BEAA-0565",
+  "courseName": "Beautician",
+  "city": "Hyderabad",
+  "location": "Borabanda",
+  "centerCode": "0565",
+  "eligibilityText": "18-27",
+  "femaleOnly": false
+ },
+ {
+  "courseId": "beautician",
+  "courseCode": "BEAM-0565",
+  "courseName": "Beautician",
+  "city": "Hyderabad",
+  "location": "Borabanda",
+  "centerCode": "0565",
+  "eligibilityText": "18-27",
+  "femaleOnly": false
+ },
+ {
+  "courseId": "tally_gst",
+  "courseCode": "TALLY-0519",
+  "courseName": "Tally Prime",
+  "city": "Hyderabad",
+  "location": "Ameerpet",
+  "centerCode": "0519",
+  "eligibilityText": "B.COM, M.COM , BCA",
+  "femaleOnly": false
+ },
+ {
+  "courseId": "tailoring",
+  "courseCode": "TALA-0565",
+  "courseName": "Tailoring",
+  "city": "Hyderabad",
+  "location": "Borabanda",
+  "centerCode": "0565",
+  "eligibilityText": "18-45",
+  "femaleOnly": false
+ },
+ {
+  "courseId": "tailoring",
+  "courseCode": "TALM-0565",
+  "courseName": "Tailoring",
+  "city": "Hyderabad",
+  "location": "Borabanda",
+  "centerCode": "0565",
+  "eligibilityText": "18-45",
+  "femaleOnly": false
+ },
+ {
+  "courseId": "entrepreneurship",
+  "courseCode": "EDP-0637",
+  "courseName": "Entrepreneurship Development Programme",
+  "city": "Hyderabad",
+  "location": "Borabanda",
+  "centerCode": "0637",
+  "eligibilityText": "18-40 YRS",
+  "femaleOnly": false
+ },
+ {
+  "courseId": "beautician",
+  "courseCode": "BN 02-0639",
+  "courseName": "Beautician Vtc",
+  "city": "Hyderabad",
+  "location": "FatheNagar",
+  "centerCode": "0639",
+  "eligibilityText": "illeterate - Graduate",
+  "femaleOnly": false
+ },
+ {
+  "courseId": "beautician",
+  "courseCode": "BN 01-0639",
+  "courseName": "Beautician Vtc",
+  "city": "Hyderabad",
+  "location": "FatheNagar",
+  "centerCode": "0639",
+  "eligibilityText": "illeterate - Graduation",
+  "femaleOnly": false
+ },
+ {
+  "courseId": "tailoring",
+  "courseCode": "TL 02-0639",
+  "courseName": "Tailoring Vtc",
+  "city": "Hyderabad",
+  "location": "FatheNagar",
+  "centerCode": "0639",
+  "eligibilityText": "18-40 yrs",
+  "femaleOnly": false
+ },
+ {
+  "courseId": "tailoring",
+  "courseCode": "TL 01-0639",
+  "courseName": "Tailoring Vtc",
+  "city": "Hyderabad",
+  "location": "FatheNagar",
+  "centerCode": "0639",
+  "eligibilityText": "18-40 YRS",
+  "femaleOnly": false
+ },
+ {
+  "courseId": "beautician",
+  "courseCode": "BT-26-0563",
+  "courseName": "Beautician Vtc",
+  "city": "Tolichowki,hyderabad",
+  "location": "Suncity",
+  "centerCode": "0563",
+  "eligibilityText": "18-27 Yrs & Education Ssc to Graduation.",
+  "femaleOnly": false
+ },
+ {
+  "courseId": "tailoring",
+  "courseCode": "TL-26-0563",
+  "courseName": "Tailoring Vtc",
+  "city": "Tolichowki,hyderabad",
+  "location": "Suncity",
+  "centerCode": "0563",
+  "eligibilityText": "Age 18-40 yrs, Illiterates, Below ssc & Intermediate.",
+  "femaleOnly": false
+ },
+ {
+  "courseId": "data_analytics",
+  "courseCode": "DA-0608",
+  "courseName": "DATA ANALYTICS",
+  "city": "Surat",
+  "location": "Surat",
+  "centerCode": "0608",
+  "eligibilityText": "Age Criteria (18 to 28). Qualification Criteria (min.12th pass out)",
+  "femaleOnly": false
+ },
+ {
+  "courseId": "data_analytics",
+  "courseCode": "DA-0638",
+  "courseName": "Data Analytics",
+  "city": "Hyderabad",
+  "location": "Madhuranagar",
+  "centerCode": "0638",
+  "eligibilityText": "SSC,INTER,ANY GRADUTE",
+  "femaleOnly": false
+ },
+ {
+  "courseId": "employability",
+  "courseCode": "IH-0630",
+  "courseName": "Employability Skills",
+  "city": "Ahmedabad",
+  "location": "Ahmedabad",
+  "centerCode": "0630",
+  "eligibilityText": "10+ 2 Years ITI / 12 pass",
+  "femaleOnly": false
+ },
+ {
+  "courseId": "employability",
+  "courseCode": "IMPAC-0625",
+  "courseName": "Employability Skills",
+  "city": "Mumbai Metropolitan Region",
+  "location": "Thane",
+  "centerCode": "0625",
+  "eligibilityText": "H.S.C/S.S.C",
+  "femaleOnly": false
+ },
+ {
+  "courseId": "employability",
+  "courseCode": "Impact Hiring-0629",
+  "courseName": "Employability Skills",
+  "city": "Nagpur",
+  "location": "Nagpur",
+  "centerCode": "0629",
+  "eligibilityText": "SSC/HSC/ITI/Graduate",
+  "femaleOnly": false
+ },
+ {
+  "courseId": "tally_gst",
+  "courseCode": "TP-0618",
+  "courseName": "Tally Prime & GST",
+  "city": "Rajkot",
+  "location": "Rajkot",
+  "centerCode": "0618",
+  "eligibilityText": "Intermediate, Graduates and Post-graduates",
+  "femaleOnly": false
+ },
+ {
+  "courseId": "data_analytics",
+  "courseCode": "DA-0618",
+  "courseName": "Data Analytics",
+  "city": "Rajkot",
+  "location": "Rajkot",
+  "centerCode": "0618",
+  "eligibilityText": "Graduates and Post-graduates",
+  "femaleOnly": false
+ },
+ {
+  "courseId": "employability",
+  "courseCode": "Impact Hiring-0633",
+  "courseName": "Employabilty skills",
+  "city": "Surat",
+  "location": "Surat",
+  "centerCode": "0633",
+  "eligibilityText": "SSC,HSC,GRADUATE",
+  "femaleOnly": false
+ },
+ {
+  "courseId": "impact_hiring",
+  "courseCode": "IH-0635",
+  "courseName": "Impact Hiring",
+  "city": "Cuttack",
+  "location": "Cuttack",
+  "centerCode": "0635",
+  "eligibilityText": "18+",
+  "femaleOnly": false
+ },
+ {
+  "courseId": "employability",
+  "courseCode": "EPS-0506",
+  "courseName": "Employability Skills",
+  "city": "Bengaluru",
+  "location": "Bommanahalli",
+  "centerCode": "0506",
+  "eligibilityText": "SSLC to Post Graduation Age 18-40 years",
+  "femaleOnly": false
+ },
+ {
+  "courseId": "employability",
+  "courseCode": "CW-0636",
+  "courseName": "Communication On Wheels",
+  "city": "Hyderabad",
+  "location": "Dilsukhnagar",
+  "centerCode": "0636",
+  "eligibilityText": "Who are looking for immediate job joiners",
+  "femaleOnly": false
+ },
+ {
+  "courseId": "impact_hiring",
+  "courseCode": "IH-0634",
+  "courseName": "Impact Hiring",
+  "city": "Bhubaneshwar",
+  "location": "Iti – Bhubaneswar",
+  "centerCode": "0634",
+  "eligibilityText": "18",
+  "femaleOnly": false
+ },
+ {
+  "courseId": "ites",
+  "courseCode": "ITes-0002-0532",
+  "courseName": "Information Technology Enabled Services",
+  "city": "Hyderabad",
+  "location": "LB Nagar",
+  "centerCode": "0532",
+  "eligibilityText": "18 to 28 years",
+  "femaleOnly": false
+ },
+ {
+  "courseId": "employability",
+  "courseCode": "IMPACT HIRING-0607",
+  "courseName": "EMPLOYABILITY SKILLS",
+  "city": "Dehradun",
+  "location": "Deharadun",
+  "centerCode": "0607",
+  "eligibilityText": "ITI PASSED OUT, AGE 18-32,",
+  "femaleOnly": false
+ },
+ {
+  "courseId": "employability",
+  "courseCode": "YEP Impact Hiring-0603",
+  "courseName": "Youth Employability Program",
+  "city": "NCR",
+  "location": "Gurugram",
+  "centerCode": "0603",
+  "eligibilityText": "Intermediate, Graduate, Pursuing Graduation , Job Seeker",
+  "femaleOnly": false
+ },
+ {
+  "courseId": "employability",
+  "courseCode": "Impact Hiring-0627",
+  "courseName": "Employability Skills",
+  "city": "Mumbai Metropolitan Region",
+  "location": "Kalyan",
+  "centerCode": "0627",
+  "eligibilityText": "HSC Passed",
+  "femaleOnly": false
+ },
+ {
+  "courseId": "employability",
+  "courseCode": "Impact Hiring-0619",
+  "courseName": "Employability Skills Training",
+  "city": "Anantapur",
+  "location": "Ananthapur",
+  "centerCode": "0619",
+  "eligibilityText": "10th, 12th, ITI, Diploma, UG & PG, B.Tech",
+  "femaleOnly": false
+ },
+ {
+  "courseId": "employability",
+  "courseCode": "Employability-0621",
+  "courseName": "Employability Skills",
+  "city": "Thiruvananthapuram",
+  "location": "Pattam Trivandrum",
+  "centerCode": "0621",
+  "eligibilityText": "10th",
+  "femaleOnly": false
+ },
+ {
+  "courseId": "employability",
+  "courseCode": "Employability skills-0593",
+  "courseName": "Employability skills",
+  "city": "Chennai",
+  "location": "Chennai",
+  "centerCode": "0593",
+  "eligibilityText": "ITI",
+  "femaleOnly": false
+ },
+ {
+  "courseId": "employability",
+  "courseCode": "Impact Hiring-0610",
+  "courseName": "Employability Skills",
+  "city": "Kanpur",
+  "location": "Kanpur",
+  "centerCode": "0610",
+  "eligibilityText": "All Final year and Placement ready Students.Age Eligibility criteria for this training is 18+",
+  "femaleOnly": false
+ },
+ {
+  "courseId": "employability",
+  "courseCode": "IMPACT HIRING-0632",
+  "courseName": "EMPLOYABILITY SKILLS",
+  "city": "Vadodara",
+  "location": "Vadodara",
+  "centerCode": "0632",
+  "eligibilityText": "18 TO 28 YEARS",
+  "femaleOnly": false
+ },
+ {
+  "courseId": "employability",
+  "courseCode": "Impact Hiring-0628",
+  "courseName": "Employability Skills",
+  "city": "Mumbai Metropolitan Region",
+  "location": "Mumbai",
+  "centerCode": "0628",
+  "eligibilityText": "ITI",
+  "femaleOnly": false
+ },
+ {
+  "courseId": "data_analytics",
+  "courseCode": "DA Cum AI-0557",
+  "courseName": "Data Analyst Cum AI",
+  "city": "Hyderabad",
+  "location": "Ghatkesar",
+  "centerCode": "0557",
+  "eligibilityText": "Age 18-32 years. Education: 10th, inter, Degree, and pG",
+  "femaleOnly": false
+ },
+ {
+  "courseId": "ai_ml",
+  "courseCode": "AI-0586",
+  "courseName": "Artificial Intelligence",
+  "city": "Bengaluru",
+  "location": "Malleswaram",
+  "centerCode": "0586",
+  "eligibilityText": "Graduate from computer science background Age: 18–28 years Computer knowledge preferred. Good communication skills and willingness to work in the AI sector",
+  "femaleOnly": false
+ },
+ {
+  "courseId": "tally_gst",
+  "courseCode": "TALLY-0586",
+  "courseName": "Accounts and Tally",
+  "city": "Bengaluru",
+  "location": "Malleswaram",
+  "centerCode": "0586",
+  "eligibilityText": "10th Pass / PUC / 12th Pass / Any Graduate Age: 18–28 years Basic computer knowledge preferred. Good communication skills and willingness to work in the Accounts and Tally sector",
+  "femaleOnly": false
+ },
+ {
+  "courseId": "bfsi",
+  "courseCode": "BFSI-0586",
+  "courseName": "Banking, Financial Services and Insurance",
+  "city": "Bengaluru",
+  "location": "Malleswaram",
+  "centerCode": "0586",
+  "eligibilityText": "10th Pass / PUC / 12th Pass / Any Graduate Age: 18–28 years Basic computer knowledge preferred. Good communication skills and willingness to work in the BFSI sector",
+  "femaleOnly": false
+ },
+ {
+  "courseId": "employability",
+  "courseCode": "Impact Hiring-0624",
+  "courseName": "Employability Skills",
+  "city": "Amritsar",
+  "location": "Amrithsar",
+  "centerCode": "0624",
+  "eligibilityText": "Graduation",
+  "femaleOnly": false
+ },
+ {
+  "courseId": "employability",
+  "courseCode": "Impact Hiring-0611",
+  "courseName": "Employability Skill",
+  "city": "Lucknow",
+  "location": "Lucknow",
+  "centerCode": "0611",
+  "eligibilityText": "10th,12th,ITI & 18+",
+  "femaleOnly": false
+ },
+ {
+  "courseId": "employability",
+  "courseCode": "Impact Hiring-0606",
+  "courseName": "Employability Skill",
+  "city": "Faridabad",
+  "location": "Faridabad",
+  "centerCode": "0606",
+  "eligibilityText": "Undergraduate and Graduate",
+  "femaleOnly": false
+ },
+ {
+  "courseId": "employability",
+  "courseCode": "Impact Hiring-0614",
+  "courseName": "Employability Skills",
+  "city": "Tumakuru",
+  "location": "Tummukur",
+  "centerCode": "0614",
+  "eligibilityText": "Graduation",
+  "femaleOnly": false
+ },
+ {
+  "courseId": "employability",
+  "courseCode": "Impact Hiring-0613",
+  "courseName": "Employability Skills",
+  "city": "Hassan",
+  "location": "Hasan",
+  "centerCode": "0613",
+  "eligibilityText": "Graduation",
+  "femaleOnly": false
+ },
+ {
+  "courseId": "employability",
+  "courseCode": "Impact Hiring-0605",
+  "courseName": "Employability Skills",
+  "city": "Guwahati",
+  "location": "Guwahati",
+  "centerCode": "0605",
+  "eligibilityText": "Graduation",
+  "femaleOnly": false
+ },
+ {
+  "courseId": "employability",
+  "courseCode": "Employability-0622",
+  "courseName": "Employability Skills",
+  "city": "Calicut",
+  "location": "Calicut",
+  "centerCode": "0622",
+  "eligibilityText": "10th",
+  "femaleOnly": false
+ },
+ {
+  "courseId": "employability",
+  "courseCode": "Impact Hiring-0609",
+  "courseName": "Employability Skill",
+  "city": "Lucknow",
+  "location": "Lucknow",
+  "centerCode": "0609",
+  "eligibilityText": "18 to 30",
+  "femaleOnly": false
+ },
+ {
+  "courseId": "general_duty_assistant",
+  "courseCode": "GDA/IMPACT-0591",
+  "courseName": "GENERAL DUTY ASSISTANT",
+  "city": "Visakhapatnam",
+  "location": "Health-NAD Vizag",
+  "centerCode": "0591",
+  "eligibilityText": "Minimum Class 8 to Class 10 pass from a recognized board is required. Some institutes prefer Class 10 or 12 with a Science background",
+  "femaleOnly": false
+ },
+ {
+  "courseId": "medical_lab_technician",
+  "courseCode": "MLT/IMPACT-0591",
+  "courseName": "Medical Laboratory Technician",
+  "city": "Visakhapatnam",
+  "location": "Health-NAD Vizag",
+  "centerCode": "0591",
+  "eligibilityText": "Depending on whether you pursue a Certificate, Diploma (DMLT), or Bachelor\\'s degree (B.Sc. MLT), the theory typically covers",
+  "femaleOnly": false
+ },
+ {
+  "courseId": "impact_hiring",
+  "courseCode": "IH-0590",
+  "courseName": "Impact Hiring",
+  "city": "Coimbatore",
+  "location": "Coimbattore",
+  "centerCode": "0590",
+  "eligibilityText": "Any Degree",
+  "femaleOnly": false
+ },
+ {
+  "courseId": "impact_hiring",
+  "courseCode": "IH-0620",
+  "courseName": "Impact Hiring",
+  "city": "NCR",
+  "location": "Noida",
+  "centerCode": "0620",
+  "eligibilityText": "18-35 years",
+  "femaleOnly": false
+ },
+ {
+  "courseId": "data_analytics",
+  "courseCode": "DA-0620",
+  "courseName": "Data Analytics",
+  "city": "NCR",
+  "location": "Noida",
+  "centerCode": "0620",
+  "eligibilityText": "Graduation, Final Year pursuing students Age criteria 18-35",
+  "femaleOnly": false
+ },
+ {
+  "courseId": "employability",
+  "courseCode": "Impact Hiring-0597",
+  "courseName": "Employibility Skills",
+  "city": "Vizianagaram",
+  "location": "Vizianagaram",
+  "centerCode": "0597",
+  "eligibilityText": "Age : 18-28 Qualification > 10th to Post Graduation",
+  "femaleOnly": false
+ },
+ {
+  "courseId": "impact_hiring",
+  "courseCode": "IH-0601",
+  "courseName": "Impact Hiring",
+  "city": "Hyderabad",
+  "location": "dilsukhnagar",
+  "centerCode": "0601",
+  "eligibilityText": "Intermediate to Any Degree",
+  "femaleOnly": false
+ },
+ {
+  "courseId": "general_duty_assistant",
+  "courseCode": "GDA-0601",
+  "courseName": "General Duty Assistance",
+  "city": "Hyderabad",
+  "location": "dilsukhnagar",
+  "centerCode": "0601",
+  "eligibilityText": "Intermediate & Any Degree",
+  "femaleOnly": false
+ },
+ {
+  "courseId": "medical_lab_technician",
+  "courseCode": "MLT-0601",
+  "courseName": "Medical Laboratory Technician",
+  "city": "Hyderabad",
+  "location": "dilsukhnagar",
+  "centerCode": "0601",
+  "eligibilityText": "Intermediate & Any Degree",
+  "femaleOnly": false
+ },
+ {
+  "courseId": "employability",
+  "courseCode": "Impact Hiring-0615",
+  "courseName": "Employability Skills",
+  "city": "Mysuru",
+  "location": "Mysore",
+  "centerCode": "0615",
+  "eligibilityText": "Graduation",
+  "femaleOnly": false
+ },
+ {
+  "courseId": "bfsi",
+  "courseCode": "BFSI-0589",
+  "courseName": "Banking, Financial Services, and Insurance",
+  "city": "Pune",
+  "location": "Pune",
+  "centerCode": "0589",
+  "eligibilityText": "Pursuing Any Graduation , Graduate, Post Graduate, Any Diploma ,Any Degree.",
+  "femaleOnly": false
+ },
+ {
+  "courseId": "ites",
+  "courseCode": "ITES-0589",
+  "courseName": "Information Technology Enabled Services",
+  "city": "Pune",
+  "location": "Pune",
+  "centerCode": "0589",
+  "eligibilityText": "12 th Pass",
+  "femaleOnly": false
+ },
+ {
+  "courseId": "general_duty_assistant",
+  "courseCode": "General Duty Assistant-0591",
+  "courseName": "GDA",
+  "city": "Visakhapatnam",
+  "location": "Health-NAD Vizag",
+  "centerCode": "0591",
+  "eligibilityText": "10th Pass (SSC) or equivalent Intermediate (10+2) – Any Group (BiPC, MPC, CEC, MEC, HEC, etc.) Intermediate Vocational Courses – Any Vocational Group ITI – Any Trade Diploma or Degree (optional, also ",
+  "femaleOnly": false
+ },
+ {
+  "courseId": "medical_lab_technician",
+  "courseCode": "Medical Laboratory Technology-0591",
+  "courseName": "MLT",
+  "city": "Visakhapatnam",
+  "location": "Health-NAD Vizag",
+  "centerCode": "0591",
+  "eligibilityText": "1.Intermediate (10+2) – BiPC (Biology, Physics & Chemistry) 2.Intermediate (10+2) – MPC (Mathematics, 3.Physics & Chemistry) (accepted by some institutions) 4.Intermediate Vocational Courses such as: ",
+  "femaleOnly": false
+ },
+ {
+  "courseId": "employability",
+  "courseCode": "Impact Hiring-0600",
+  "courseName": "Employability Skills",
+  "city": "Nellore",
+  "location": "Nellore",
+  "centerCode": "0600",
+  "eligibilityText": "Minimum eligibility for the course 10th, 12th, Diploma",
+  "femaleOnly": false
+ },
+ {
+  "courseId": "impact_hiring",
+  "courseCode": "Impact Hiring-0595",
+  "courseName": "Impact Hiring-ITI",
+  "city": "Visakhapatnam",
+  "location": "ITI - Vizag",
+  "centerCode": "0595",
+  "eligibilityText": "ITI",
+  "femaleOnly": false
+ },
+ {
+  "courseId": "employability",
+  "courseCode": "Impact Hiring-0616",
+  "courseName": "Employability skills",
+  "city": "Raichur",
+  "location": "Raichur",
+  "centerCode": "0616",
+  "eligibilityText": "SSLC,PUC,ANY DEGREE",
+  "femaleOnly": false
+ },
+ {
+  "courseId": "employability",
+  "courseCode": "Impact Hiring-0592",
+  "courseName": "Employability Skill Training",
+  "city": "Madurai",
+  "location": "Madurai",
+  "centerCode": "0592",
+  "eligibilityText": "10th, 12th, ITI, Diploma, UG & PG",
+  "femaleOnly": false
+ },
+ {
+  "courseId": "electric_auto",
+  "courseCode": "EV Auto Training-0623",
+  "courseName": "Electric Auto Training",
+  "city": "Bengaluru",
+  "location": "Bangalore",
+  "centerCode": "0623",
+  "eligibilityText": "Females who are widows, single parent and in need of financial assistance. Age 18 - 40 years",
+  "femaleOnly": true
+ },
+ {
+  "courseId": "employability",
+  "courseCode": "EMPS-0599",
+  "courseName": "Employability Skill",
+  "city": "Bengaluru",
+  "location": "Bengaluru",
+  "centerCode": "0599",
+  "eligibilityText": "ITI",
+  "femaleOnly": false
+ },
+ {
+  "courseId": "impact_hiring",
+  "courseCode": "Impact Hiring-0588",
+  "courseName": "Impact Hiring - Infosys",
+  "city": "Aurangabad",
+  "location": "Aurangabad",
+  "centerCode": "0588",
+  "eligibilityText": "12th Pass & above",
+  "femaleOnly": false
+ },
+ {
+  "courseId": "tally_gst",
+  "courseCode": "Tally-0587",
+  "courseName": "Tally Prime with GST",
+  "city": "Vadodara",
+  "location": "Vadodara",
+  "centerCode": "0587",
+  "eligibilityText": "10+2 Passed",
+  "femaleOnly": false
+ },
+ {
+  "courseId": "data_analytics",
+  "courseCode": "DA-0587",
+  "courseName": "Data Analytics",
+  "city": "Vadodara",
+  "location": "Vadodara",
+  "centerCode": "0587",
+  "eligibilityText": "Any Graduate (Graduation Final Year Pursuing)",
+  "femaleOnly": false
+ },
+ {
+  "courseId": "crm_data_entry",
+  "courseCode": "CRM-0517",
+  "courseName": "CRM Domestic Non-Voice",
+  "city": "Hyderabad",
+  "location": "Vidyanagar",
+  "centerCode": "0517",
+  "eligibilityText": "18-35",
+  "femaleOnly": false
+ },
+ {
+  "courseId": "impact_hiring",
+  "courseCode": "IMPACT HIRING - TAMIL NADU-0580",
+  "courseName": "Impact Hiring - Tamil Nadu",
+  "city": "Vijayawada",
+  "location": "Vijayawada",
+  "centerCode": "0580",
+  "eligibilityText": "18-32 Years",
+  "femaleOnly": false
+ },
+ {
+  "courseId": "impact_hiring",
+  "courseCode": "IMPACT HIRING - ANDHRA PRADESH-0580",
+  "courseName": "Impact Hiring - Andhra Pradesh",
+  "city": "Vijayawada",
+  "location": "Vijayawada",
+  "centerCode": "0580",
+  "eligibilityText": "18-32 Years",
+  "femaleOnly": false
+ },
+ {
+  "courseId": "data_analytics",
+  "courseCode": "Data Analytics-0539",
+  "courseName": "Data Analytics",
+  "city": "Kochi",
+  "location": "Kaloor,Kochi",
+  "centerCode": "0539",
+  "eligibilityText": "10th",
+  "femaleOnly": false
+ },
+ {
+  "courseId": "ites",
+  "courseCode": "ITES-0531",
+  "courseName": "INFORMATION TECHNOLOGY ENABLED SERVICES",
+  "city": "Hyderabad",
+  "location": "Mehdipatnam",
+  "centerCode": "0531",
+  "eligibilityText": "INTER,GRADUATE,PG",
+  "femaleOnly": false
+ },
+ {
+  "courseId": "crm_data_entry",
+  "courseCode": "DDEO-0517",
+  "courseName": "Domestic Data Entry Operator",
+  "city": "Hyderabad",
+  "location": "Vidyanagar",
+  "centerCode": "0517",
+  "eligibilityText": "18-35",
+  "femaleOnly": false
+ },
+ {
+  "courseId": "ai_ml",
+  "courseCode": "AI-0581",
+  "courseName": "Artificial Intelligence (AI) literacy",
+  "city": "Indore",
+  "location": "Indore",
+  "centerCode": "0581",
+  "eligibilityText": "Pre screening test of students and graduation complete",
+  "femaleOnly": false
+ },
+ {
+  "courseId": "ai_ml",
+  "courseCode": "AI-0582",
+  "courseName": "Artificial Intelligence",
+  "city": "Bhubaneshwar",
+  "location": "Bhubaneshwar",
+  "centerCode": "0582",
+  "eligibilityText": "1. A candidate must have a degree of Intermediate of Science/ B.C.A./ B.Sc. 2. Must have a basic knowledge of Computer. 3. MCA/ B.Tech/ M.Tech candidates may take admission",
+  "femaleOnly": false
+ },
+ {
+  "courseId": "ai_ml",
+  "courseCode": "AI-0585",
+  "courseName": "Artificial Intelligence",
+  "city": "Coimbatore",
+  "location": "Coimbatore",
+  "centerCode": "0585",
+  "eligibilityText": "Degree",
+  "femaleOnly": false
+ },
+ {
+  "courseId": "ai_ml",
+  "courseCode": "AI-0584",
+  "courseName": "Artificial Intelligence",
+  "city": "Ahmedabad",
+  "location": "Gandhinagar",
+  "centerCode": "0584",
+  "eligibilityText": "Any Graduate(Pre-final year, final year, Masters)",
+  "femaleOnly": false
+ },
+ {
+  "courseId": "ai_ml",
+  "courseCode": "AI-Fund-0583",
+  "courseName": "AI Fundamentals",
+  "city": "Nagpur",
+  "location": "Nagpur",
+  "centerCode": "0583",
+  "eligibilityText": "Pre-Final & Final Year of Graduation & B.Tech Candidates",
+  "femaleOnly": false
+ },
+ {
+  "courseId": "impact_hiring",
+  "courseCode": "Impact Training-0576",
+  "courseName": "Impact Training",
+  "city": "Hyderabad",
+  "location": "Vidyanagar",
+  "centerCode": "0576",
+  "eligibilityText": "Inter & Degree",
+  "femaleOnly": false
+ },
+ {
+  "courseId": "data_analytics",
+  "courseCode": "DA-0579",
+  "courseName": "Data Analytics",
+  "city": "Hyderabad",
+  "location": "Tarnaka",
+  "centerCode": "0579",
+  "eligibilityText": "18-28 years",
+  "femaleOnly": false
+ },
+ {
+  "courseId": "employability",
+  "courseCode": "Impact Hiring-0578",
+  "courseName": "Employability Skills",
+  "city": "Hyderabad",
+  "location": "Tarnaka",
+  "centerCode": "0578",
+  "eligibilityText": "ITI/Diploma",
+  "femaleOnly": false
+ },
+ {
+  "courseId": "bfsi",
+  "courseCode": "BFSI-0576",
+  "courseName": "Business Finance Insurance & Services",
+  "city": "Hyderabad",
+  "location": "Vidyanagar",
+  "centerCode": "0576",
+  "eligibilityText": "Bcom",
+  "femaleOnly": false
+ },
+ {
+  "courseId": "waise_women_in_ai",
+  "courseCode": "WAISE-0574",
+  "courseName": "Women in Artificial Intelligence skills and employability(WAISE)",
+  "city": "Pune",
+  "location": "Pune",
+  "centerCode": "0574",
+  "eligibilityText": "STEM Background Female Students",
+  "femaleOnly": true
+ },
+ {
+  "courseId": "employability",
+  "courseCode": "Employability Skills-0576",
+  "courseName": "Employability Skills",
+  "city": "Hyderabad",
+  "location": "Vidyanagar",
+  "centerCode": "0576",
+  "eligibilityText": "Degree & PG Final Year Candidates",
+  "femaleOnly": false
+ },
+ {
+  "courseId": "waise_women_in_ai",
+  "courseCode": "WAISE-0571",
+  "courseName": "Women in Artificial Intelligence skills and employability(WAISE)",
+  "city": "Hyderabad",
+  "location": "Musarambagh",
+  "centerCode": "0571",
+  "eligibilityText": "STEM Background Female Students",
+  "femaleOnly": true
+ },
+ {
+  "courseId": "waise_women_in_ai",
+  "courseCode": "WAISE-0572",
+  "courseName": "Women In Artificial Intelligence Skills And Employability",
+  "city": "Chennai",
+  "location": "West Tambaram",
+  "centerCode": "0572",
+  "eligibilityText": "STEM Background Female Students",
+  "femaleOnly": true
+ },
+ {
+  "courseId": "waise_women_in_ai",
+  "courseCode": "WAISE-0573",
+  "courseName": "Women In Artificial Intelligence Skills And Employability",
+  "city": "NCR",
+  "location": "Noida",
+  "centerCode": "0573",
+  "eligibilityText": "STEM Background Female Students",
+  "femaleOnly": true
+ },
+ {
+  "courseId": "waise_women_in_ai",
+  "courseCode": "WAISE-0570",
+  "courseName": "Women In Artificial Intelligence Skills And Employability",
+  "city": "Bengaluru",
+  "location": "Bengaluru",
+  "centerCode": "0570",
+  "eligibilityText": "STEM Background Female Students",
+  "femaleOnly": true
+ },
+ {
+  "courseId": "ites",
+  "courseCode": "ITES-0525",
+  "courseName": "Information Technology Enabled Services",
+  "city": "Bengaluru",
+  "location": "Bommanahalli",
+  "centerCode": "0525",
+  "eligibilityText": "SSC to Post Graduation",
+  "femaleOnly": false
+ },
+ {
+  "courseId": "employability",
+  "courseCode": "CS-0545",
+  "courseName": "Communication Skill",
+  "city": "Bengaluru",
+  "location": "Banashankari",
+  "centerCode": "0545",
+  "eligibilityText": "10th, PUC, and Any Graduate",
+  "femaleOnly": false
+ },
+ {
+  "courseId": "investment_finance",
+  "courseCode": "Investment Management-0562",
+  "courseName": "Investment Management",
+  "city": "Guntur",
+  "location": "Guntur",
+  "centerCode": "0562",
+  "eligibilityText": "Any Student from Finance Background",
+  "femaleOnly": false
+ },
+ {
+  "courseId": "ai_ml",
+  "courseCode": "Python-0557",
+  "courseName": "Python",
+  "city": "Hyderabad",
+  "location": "Ghatkesar",
+  "centerCode": "0557",
+  "eligibilityText": "Age: 18 - 32 Years, Education: 10th, Inter, Degree, PG",
+  "femaleOnly": false
+ },
+ {
+  "courseId": "employability",
+  "courseCode": "Impact Hiring-0549",
+  "courseName": "Emploability Skills",
+  "city": "Bengaluru",
+  "location": "Mysore Road",
+  "centerCode": "0549",
+  "eligibilityText": "Typing, Communication Skills, Interview Skills, Resume Preparation and Soft Skills",
+  "femaleOnly": false
+ },
+ {
+  "courseId": "employability",
+  "courseCode": "ES-0522",
+  "courseName": "Employability SKills",
+  "city": "Hyderabad",
+  "location": "Secunderabad",
+  "centerCode": "0522",
+  "eligibilityText": "Who are looking for immediate job joiners after 15 employability skills",
+  "femaleOnly": false
+ },
+ {
+  "courseId": "ites",
+  "courseCode": "ITES-0551",
+  "courseName": "Information Technology Enable services",
+  "city": "Bengaluru",
+  "location": "Chandapura",
+  "centerCode": "0551",
+  "eligibilityText": "Students who discontinue their education after PUC or Diploma or final year graduation students.",
+  "femaleOnly": false
+ },
+ {
+  "courseId": "employability",
+  "courseCode": "IMPACT HIRING-0551",
+  "courseName": "Employability Skill",
+  "city": "Bengaluru",
+  "location": "Chandapura",
+  "centerCode": "0551",
+  "eligibilityText": "Graduation",
+  "femaleOnly": false
+ },
+ {
+  "courseId": "employability",
+  "courseCode": "IMPACT HIRING-0552",
+  "courseName": "Employabality Skills",
+  "city": "Bengaluru",
+  "location": "KR Puram",
+  "centerCode": "0552",
+  "eligibilityText": "Graduation",
+  "femaleOnly": false
+ },
+ {
+  "courseId": "ites",
+  "courseCode": "ITES-0552",
+  "courseName": "Information Technology Enabled Service",
+  "city": "Bengaluru",
+  "location": "KR Puram",
+  "centerCode": "0552",
+  "eligibilityText": "Students who discontinue their education after PUC or Diploma or final year graduation students.",
+  "femaleOnly": false
+ },
+ {
+  "courseId": "full_stack_java",
+  "courseCode": "FULL STACK JAVA-0552",
+  "courseName": "FULL STACK JAVA",
+  "city": "Bengaluru",
+  "location": "KR Puram",
+  "centerCode": "0552",
+  "eligibilityText": "Graduation final year or Qualified STEM Background male and female students",
+  "femaleOnly": false
+ },
+ {
+  "courseId": "full_stack_java",
+  "courseCode": "Full Stock Java-0551",
+  "courseName": "Full Stock Java",
+  "city": "Bengaluru",
+  "location": "Chandapura",
+  "centerCode": "0551",
+  "eligibilityText": "Graduation final year or Qualified STEM Background male and female students",
+  "femaleOnly": false
+ },
+ {
+  "courseId": "entrepreneurship",
+  "courseCode": "EDP-0559",
+  "courseName": "Entrepreneurship Development Program",
+  "city": "Hyderabad",
+  "location": "Punjagutta",
+  "centerCode": "0559",
+  "eligibilityText": "18 to 45",
+  "femaleOnly": false
+ },
+ {
+  "courseId": "ites",
+  "courseCode": "ITES-0559",
+  "courseName": "Information Technology Enabled Services",
+  "city": "Hyderabad",
+  "location": "Punjagutta",
+  "centerCode": "0559",
+  "eligibilityText": "18 to 50",
+  "femaleOnly": false
+ },
+ {
+  "courseId": "entrepreneurship",
+  "courseCode": "EDP-0560",
+  "courseName": "Entrepreneurship Development Programme",
+  "city": "Mumbai Metropolitan Region",
+  "location": "Airoli, Navi Mumbai",
+  "centerCode": "0560",
+  "eligibilityText": "For Cancer Survivors Age Between !8 to 45 Years.",
+  "femaleOnly": false
+ },
+ {
+  "courseId": "ites",
+  "courseCode": "ITES-0560",
+  "courseName": "Information Technology Enabled Service",
+  "city": "Mumbai Metropolitan Region",
+  "location": "Airoli, Navi Mumbai",
+  "centerCode": "0560",
+  "eligibilityText": "Cancer Survivors Age Between 18 to 45 Years.",
+  "femaleOnly": false
+ },
+ {
+  "courseId": "employability",
+  "courseCode": "Impact Hiring-0517",
+  "courseName": "Employability Skills",
+  "city": "Hyderabad",
+  "location": "Vidyanagar",
+  "centerCode": "0517",
+  "eligibilityText": "18-35",
+  "femaleOnly": false
+ },
+ {
+  "courseId": "ites",
+  "courseCode": "ITES-0549",
+  "courseName": "Information Technology Enable services",
+  "city": "Bengaluru",
+  "location": "Mysore Road",
+  "centerCode": "0549",
+  "eligibilityText": "Students who discontinue their education after PUC or Diploma or final year graduation students.",
+  "femaleOnly": false
+ },
+ {
+  "courseId": "full_stack_java",
+  "courseCode": "FULL STACK JAVA-0549",
+  "courseName": "FULL STACK JAVA",
+  "city": "Bengaluru",
+  "location": "Mysore Road",
+  "centerCode": "0549",
+  "eligibilityText": "Graduation final year or Qualified STEM Background male and female students",
+  "femaleOnly": false
+ },
+ {
+  "courseId": "full_stack_java",
+  "courseCode": "IT-0553",
+  "courseName": "Full Stack Java",
+  "city": "Chennai",
+  "location": "Poonnamalle",
+  "centerCode": "0553",
+  "eligibilityText": "B.E, B.Tech, B.S.C, B.C.A, M.S.C, M.C.A",
+  "femaleOnly": false
+ },
+ {
+  "courseId": "impact_hiring",
+  "courseCode": "Impact Hiring-0553",
+  "courseName": "Impact Hiring",
+  "city": "Chennai",
+  "location": "Poonnamalle",
+  "centerCode": "0553",
+  "eligibilityText": "SSLC, HSC, Graduates.",
+  "femaleOnly": false
+ },
+ {
+  "courseId": "employability",
+  "courseCode": "Impact Hiring-0541",
+  "courseName": "Employability Skills",
+  "city": "Pune",
+  "location": "Pune",
+  "centerCode": "0541",
+  "eligibilityText": "10+2, Diploma",
+  "femaleOnly": false
+ },
+ {
+  "courseId": "employability",
+  "courseCode": "IMPACT HIRING-0550",
+  "courseName": "Employabilty Skills",
+  "city": "Gulbarga",
+  "location": "Gulbarga",
+  "centerCode": "0550",
+  "eligibilityText": "Graduation",
+  "femaleOnly": false
+ },
+ {
+  "courseId": "ites",
+  "courseCode": "ITES-0539",
+  "courseName": "IT Enabled Services",
+  "city": "Kochi",
+  "location": "Kaloor,Kochi",
+  "centerCode": "0539",
+  "eligibilityText": "10th Pass",
+  "femaleOnly": false
+ },
+ {
+  "courseId": "retail_sales",
+  "courseCode": "RTT-0556",
+  "courseName": "RETAIL",
+  "city": "Hyderabad",
+  "location": "Medchal",
+  "centerCode": "0556",
+  "eligibilityText": "18-40 Years",
+  "femaleOnly": false
+ },
+ {
+  "courseId": "retail_sales",
+  "courseCode": "RTT-0556",
+  "courseName": "RETAIL",
+  "city": "Hyderabad",
+  "location": "Medchal",
+  "centerCode": "0556",
+  "eligibilityText": "18-40 Years",
+  "femaleOnly": false
+ },
+ {
+  "courseId": "ites",
+  "courseCode": "ITES-0556",
+  "courseName": "Information Technology Enabled Services",
+  "city": "Hyderabad",
+  "location": "Medchal",
+  "centerCode": "0556",
+  "eligibilityText": "18-35 Years",
+  "femaleOnly": false
+ },
+ {
+  "courseId": "ites",
+  "courseCode": "ITES-0556",
+  "courseName": "Information Technology Enabled Services",
+  "city": "Hyderabad",
+  "location": "Medchal",
+  "centerCode": "0556",
+  "eligibilityText": "18-35 Years",
+  "femaleOnly": false
+ },
+ {
+  "courseId": "full_stack_java",
+  "courseCode": "JAVA CUM PYTHON-0557",
+  "courseName": "Java Fullstack developer CUM PYTHON",
+  "city": "Hyderabad",
+  "location": "Ghatkesar",
+  "centerCode": "0557",
+  "eligibilityText": "Age: 18 - 32 Years, Education: 10th, Inter, Degree, PG",
+  "femaleOnly": false
+ },
+ {
+  "courseId": "employability",
+  "courseCode": "Employability-0539",
+  "courseName": "Employability Skills",
+  "city": "Kochi",
+  "location": "Kaloor,Kochi",
+  "centerCode": "0539",
+  "eligibilityText": "Above SSC(10th)",
+  "femaleOnly": false
+ },
+ {
+  "courseId": "impact_hiring",
+  "courseCode": "IH-0543",
+  "courseName": "Impact Hiring",
+  "city": "Bomikhal , Bhubaneshwar",
+  "location": "Hub – Bhubaneswar",
+  "centerCode": "0543",
+  "eligibilityText": "",
+  "femaleOnly": false
+ },
+ {
+  "courseId": "ites",
+  "courseCode": "ITES-0543",
+  "courseName": "Information Technology Enabled Service",
+  "city": "Bomikhal , Bhubaneshwar",
+  "location": "Hub – Bhubaneswar",
+  "centerCode": "0543",
+  "eligibilityText": "",
+  "femaleOnly": false
+ },
+ {
+  "courseId": "full_stack_java",
+  "courseCode": "IT-0543",
+  "courseName": "Full Stack Java",
+  "city": "Bomikhal , Bhubaneshwar",
+  "location": "Hub – Bhubaneswar",
+  "centerCode": "0543",
+  "eligibilityText": "BSC or B.Tech",
+  "femaleOnly": false
+ },
+ {
+  "courseId": "ites",
+  "courseCode": "ITES-0554",
+  "courseName": "Information Technology Enabling Services",
+  "city": "Chennai",
+  "location": "Perambur",
+  "centerCode": "0554",
+  "eligibilityText": "",
+  "femaleOnly": false
+ },
+ {
+  "courseId": "full_stack_java",
+  "courseCode": "IT-0554",
+  "courseName": "Full Stack Java",
+  "city": "Chennai",
+  "location": "Perambur",
+  "centerCode": "0554",
+  "eligibilityText": "",
+  "femaleOnly": false
+ },
+ {
+  "courseId": "full_stack_java",
+  "courseCode": "Java FullStack-0546",
+  "courseName": "Java FullStack",
+  "city": "Chennai",
+  "location": "Chromepet",
+  "centerCode": "0546",
+  "eligibilityText": "",
+  "femaleOnly": false
+ },
+ {
+  "courseId": "ites",
+  "courseCode": "ITES-0546",
+  "courseName": "Information Technology Enabled Services",
+  "city": "Chennai",
+  "location": "Chromepet",
+  "centerCode": "0546",
+  "eligibilityText": "",
+  "femaleOnly": false
+ },
+ {
+  "courseId": "retail_sales",
+  "courseCode": "Retails-0528",
+  "courseName": "Retail Sales Associate",
+  "city": "Coimbatore",
+  "location": "Anna Silai",
+  "centerCode": "0528",
+  "eligibilityText": "",
+  "femaleOnly": false
+ },
+ {
+  "courseId": "employability",
+  "courseCode": "Soft Skill-0547",
+  "courseName": "Soft Skill Sesion",
+  "city": "Mumbai Metropolitan Region",
+  "location": "Kurla",
+  "centerCode": "0547",
+  "eligibilityText": "",
+  "femaleOnly": false
+ },
+ {
+  "courseId": "ites",
+  "courseCode": "ITES-0550",
+  "courseName": "Information Technology Enable services",
+  "city": "Gulbarga",
+  "location": "Gulbarga",
+  "centerCode": "0550",
+  "eligibilityText": "Students who discontinue their education after PUC or Diploma or final year graduation students.",
+  "femaleOnly": false
+ },
+ {
+  "courseId": "employability",
+  "courseCode": "Impact Hiring-0554",
+  "courseName": "Employability Skill Training",
+  "city": "Chennai",
+  "location": "Perambur",
+  "centerCode": "0554",
+  "eligibilityText": "",
+  "femaleOnly": false
+ },
+ {
+  "courseId": "ites",
+  "courseCode": "ITES-0555",
+  "courseName": "INFORMATION TECHNOLOGY ENABLED SERVICES",
+  "city": "Hyderabad",
+  "location": "Mehdipatnam",
+  "centerCode": "0555",
+  "eligibilityText": "",
+  "femaleOnly": false
+ },
+ {
+  "courseId": "full_stack_java",
+  "courseCode": "FULL STACK JAVA-0541",
+  "courseName": "Full Stack Java",
+  "city": "Pune",
+  "location": "Pune",
+  "centerCode": "0541",
+  "eligibilityText": "age - 18 to 30 years and IT, Comp, E&TC Science graduate",
+  "femaleOnly": false
+ },
+ {
+  "courseId": "ites",
+  "courseCode": "ITES-0541",
+  "courseName": "Information Technology Enabled Service",
+  "city": "Pune",
+  "location": "Pune",
+  "centerCode": "0541",
+  "eligibilityText": "",
+  "femaleOnly": false
+ },
+ {
+  "courseId": "employability",
+  "courseCode": "Impact Hiring-0530",
+  "courseName": "Employabilty Skills",
+  "city": "Chennai",
+  "location": "Chennai-Koyambedu",
+  "centerCode": "0530",
+  "eligibilityText": "",
+  "femaleOnly": false
+ },
+ {
+  "courseId": "full_stack_java",
+  "courseCode": "IT-0530",
+  "courseName": "FullStack Java",
+  "city": "Chennai",
+  "location": "Chennai-Koyambedu",
+  "centerCode": "0530",
+  "eligibilityText": "",
+  "femaleOnly": false
+ },
+ {
+  "courseId": "ites",
+  "courseCode": "ITES-0530",
+  "courseName": "Information Technology Enabled Services",
+  "city": "Chennai",
+  "location": "Chennai-Koyambedu",
+  "centerCode": "0530",
+  "eligibilityText": "",
+  "femaleOnly": false
+ },
+ {
+  "courseId": "employability",
+  "courseCode": "Impact Hiring-0536",
+  "courseName": "Employability Skills",
+  "city": "NCR",
+  "location": "Noida",
+  "centerCode": "0536",
+  "eligibilityText": "",
+  "femaleOnly": false
+ },
+ {
+  "courseId": "ites",
+  "courseCode": "ITES-0536",
+  "courseName": "Information Technology Enabled Services",
+  "city": "NCR",
+  "location": "Noida",
+  "centerCode": "0536",
+  "eligibilityText": "",
+  "femaleOnly": false
+ },
+ {
+  "courseId": "employability",
+  "courseCode": "Impact Hiring-0538",
+  "courseName": "Employabilty Skills",
+  "city": "Mumbai Metropolitan Region",
+  "location": "Vashi",
+  "centerCode": "0538",
+  "eligibilityText": "",
+  "femaleOnly": false
+ },
+ {
+  "courseId": "employability",
+  "courseCode": "Impact Hiring-0533",
+  "courseName": "Employability Skills",
+  "city": "Hyderabad",
+  "location": "Alwal",
+  "centerCode": "0533",
+  "eligibilityText": "",
+  "femaleOnly": false
+ },
+ {
+  "courseId": "full_stack_java",
+  "courseCode": "IT-0533",
+  "courseName": "Full Stack Java",
+  "city": "Hyderabad",
+  "location": "Alwal",
+  "centerCode": "0533",
+  "eligibilityText": "",
+  "femaleOnly": false
+ },
+ {
+  "courseId": "ites",
+  "courseCode": "ITES-0533",
+  "courseName": "Information Technology Enable Service",
+  "city": "Hyderabad",
+  "location": "Alwal",
+  "centerCode": "0533",
+  "eligibilityText": "",
+  "femaleOnly": false
+ },
+ {
+  "courseId": "ites",
+  "courseCode": "ITES-0538",
+  "courseName": "Information Technology Enabled Service",
+  "city": "Mumbai Metropolitan Region",
+  "location": "Vashi",
+  "centerCode": "0538",
+  "eligibilityText": "",
+  "femaleOnly": false
+ },
+ {
+  "courseId": "employability",
+  "courseCode": "Impact hiring-0540",
+  "courseName": "Employability Skill",
+  "city": "Indore",
+  "location": "Indore",
+  "centerCode": "0540",
+  "eligibilityText": "",
+  "femaleOnly": false
+ },
+ {
+  "courseId": "ites",
+  "courseCode": "ITES-0540",
+  "courseName": "Information Technology Enabled Services",
+  "city": "Indore",
+  "location": "Indore",
+  "centerCode": "0540",
+  "eligibilityText": "",
+  "femaleOnly": false
+ },
+ {
+  "courseId": "ites",
+  "courseCode": "ITES-0534",
+  "courseName": "Information Technology and Enabled Services",
+  "city": "Hyderabad",
+  "location": "Lingampally",
+  "centerCode": "0534",
+  "eligibilityText": "",
+  "femaleOnly": false
+ },
+ {
+  "courseId": "full_stack_java",
+  "courseCode": "Java Fullstack-0534",
+  "courseName": "Java Fullstack development",
+  "city": "Hyderabad",
+  "location": "Lingampally",
+  "centerCode": "0534",
+  "eligibilityText": "",
+  "femaleOnly": false
+ },
+ {
+  "courseId": "employability",
+  "courseCode": "IMPACT HIRING-0544",
+  "courseName": "Employability Skills",
+  "city": "Warangal",
+  "location": "Warangal",
+  "centerCode": "0544",
+  "eligibilityText": "Graduation",
+  "femaleOnly": false
+ },
+ {
+  "courseId": "ites",
+  "courseCode": "ITES-0544",
+  "courseName": "Information Technology Enable services",
+  "city": "Warangal",
+  "location": "Warangal",
+  "centerCode": "0544",
+  "eligibilityText": "Students who discontinue their education after PUC or Diploma or final year graduation students.",
+  "femaleOnly": false
+ },
+ {
+  "courseId": "employability",
+  "courseCode": "Impact Hiring-0532",
+  "courseName": "Employability Skills",
+  "city": "Hyderabad",
+  "location": "LB Nagar",
+  "centerCode": "0532",
+  "eligibilityText": "18-28",
+  "femaleOnly": false
+ },
+ {
+  "courseId": "ites",
+  "courseCode": "ITES-0532",
+  "courseName": "Information Technology Enabled Services",
+  "city": "Hyderabad",
+  "location": "LB Nagar",
+  "centerCode": "0532",
+  "eligibilityText": "",
+  "femaleOnly": false
+ },
+ {
+  "courseId": "employability",
+  "courseCode": "Impact Hiring-0534",
+  "courseName": "Employability Skills",
+  "city": "Hyderabad",
+  "location": "Lingampally",
+  "centerCode": "0534",
+  "eligibilityText": "",
+  "femaleOnly": false
+ },
+ {
+  "courseId": "employability",
+  "courseCode": "Impact Hiring-0542",
+  "courseName": "Employability Skills",
+  "city": "Visakhapatnam",
+  "location": "Maddilapalem",
+  "centerCode": "0542",
+  "eligibilityText": "",
+  "femaleOnly": false
+ },
+ {
+  "courseId": "full_stack_java",
+  "courseCode": "IT-0542",
+  "courseName": "Full Stack Java",
+  "city": "Visakhapatnam",
+  "location": "Maddilapalem",
+  "centerCode": "0542",
+  "eligibilityText": "",
+  "femaleOnly": false
+ },
+ {
+  "courseId": "ites",
+  "courseCode": "ITES-0542",
+  "courseName": "Information Technology Enable Services",
+  "city": "Visakhapatnam",
+  "location": "Maddilapalem",
+  "centerCode": "0542",
+  "eligibilityText": "",
+  "femaleOnly": false
+ },
+ {
+  "courseId": "retail_sales",
+  "courseCode": "Retail-0548",
+  "courseName": "Retail",
+  "city": "Pune",
+  "location": "Hadapsar",
+  "centerCode": "0548",
+  "eligibilityText": "HSC",
+  "femaleOnly": false
+ },
+ {
+  "courseId": "ites",
+  "courseCode": "ITES-0548",
+  "courseName": "Information Technology Enabled Services",
+  "city": "Pune",
+  "location": "Hadapsar",
+  "centerCode": "0548",
+  "eligibilityText": "HSC",
+  "femaleOnly": false
+ },
+ {
+  "courseId": "ites",
+  "courseCode": "ITES-0528",
+  "courseName": "IT Enabled Services",
+  "city": "Coimbatore",
+  "location": "Anna Silai",
+  "centerCode": "0528",
+  "eligibilityText": "",
+  "femaleOnly": false
+ },
+ {
+  "courseId": "impact_hiring",
+  "courseCode": "IMPACT HIRING-0535",
+  "courseName": "Direct Placements",
+  "city": "Mahabubnagar",
+  "location": "Mahabubnagar",
+  "centerCode": "0535",
+  "eligibilityText": "18-30",
+  "femaleOnly": false
+ },
+ {
+  "courseId": "ites",
+  "courseCode": "ITES-0535",
+  "courseName": "INFORMATION TECHNOLOGY ENABLED SERVICES",
+  "city": "Mahabubnagar",
+  "location": "Mahabubnagar",
+  "centerCode": "0535",
+  "eligibilityText": "18-30",
+  "femaleOnly": false
+ },
+ {
+  "courseId": "retail_sales",
+  "courseCode": "RSA-0517",
+  "courseName": "Retail sales associate",
+  "city": "Hyderabad",
+  "location": "Vidyanagar",
+  "centerCode": "0517",
+  "eligibilityText": "18-35",
+  "femaleOnly": false
+ },
+ {
+  "courseId": "ai_ml",
+  "courseCode": "AI-0517",
+  "courseName": "Artificial Intelligence",
+  "city": "Hyderabad",
+  "location": "Vidyanagar",
+  "centerCode": "0517",
+  "eligibilityText": "18-35",
+  "femaleOnly": false
+ },
+ {
+  "courseId": "ites",
+  "courseCode": "ITES-0522",
+  "courseName": "Information Technology Enabled Services",
+  "city": "Hyderabad",
+  "location": "Secunderabad",
+  "centerCode": "0522",
+  "eligibilityText": "",
+  "femaleOnly": false
+ },
+ {
+  "courseId": "retail_sales",
+  "courseCode": "RSA-0522",
+  "courseName": "Retails Sales Associate",
+  "city": "Hyderabad",
+  "location": "Secunderabad",
+  "centerCode": "0522",
+  "eligibilityText": "",
+  "femaleOnly": false
+ },
+ {
+  "courseId": "food_beverage",
+  "courseCode": "F&B-0522",
+  "courseName": "Food &Beverage Services",
+  "city": "Hyderabad",
+  "location": "Secunderabad",
+  "centerCode": "0522",
+  "eligibilityText": "",
+  "femaleOnly": false
+ },
+ {
+  "courseId": "ites",
+  "courseCode": "ITES-0516",
+  "courseName": "information Technology Enabled Services",
+  "city": "Hyderabad",
+  "location": "Mehdipatnam",
+  "centerCode": "0516",
+  "eligibilityText": "",
+  "femaleOnly": false
+ },
+ {
+  "courseId": "employability",
+  "courseCode": "Employability skills-0518",
+  "courseName": "Employability skills",
+  "city": "Hyderabad",
+  "location": "Kukatpally",
+  "centerCode": "0518",
+  "eligibilityText": "",
+  "femaleOnly": false
+ },
+ {
+  "courseId": "data_analytics",
+  "courseCode": "Data Analytics-0518",
+  "courseName": "Data Analytics",
+  "city": "Hyderabad",
+  "location": "Kukatpally",
+  "centerCode": "0518",
+  "eligibilityText": "",
+  "femaleOnly": false
+ },
+ {
+  "courseId": "data_analytics",
+  "courseCode": "DA-0501",
+  "courseName": "Data Analytics",
+  "city": "Hyderabad",
+  "location": "Madhuranagar",
+  "centerCode": "0501",
+  "eligibilityText": "",
+  "femaleOnly": false
+ },
+ {
+  "courseId": "ai_ml",
+  "courseCode": "AI-0501",
+  "courseName": "Artificial Intelligence",
+  "city": "Hyderabad",
+  "location": "Madhuranagar",
+  "centerCode": "0501",
+  "eligibilityText": "",
+  "femaleOnly": false
+ },
+ {
+  "courseId": "web_mobile",
+  "courseCode": "WMA-0519",
+  "courseName": "Web Mobile Applications",
+  "city": "Hyderabad",
+  "location": "Ameerpet",
+  "centerCode": "0519",
+  "eligibilityText": "B.TECH, BSC,BCA,M.TECH,MBA",
+  "femaleOnly": false
+ },
+ {
+  "courseId": "investment_finance",
+  "courseCode": "Investment Management-0518",
+  "courseName": "Investment Management",
+  "city": "Hyderabad",
+  "location": "Kukatpally",
+  "centerCode": "0518",
+  "eligibilityText": "",
+  "femaleOnly": false
+ },
+ {
+  "courseId": "employability",
+  "courseCode": "SS-0517",
+  "courseName": "Soft skills",
+  "city": "Hyderabad",
+  "location": "Vidyanagar",
+  "centerCode": "0517",
+  "eligibilityText": "18-35",
+  "femaleOnly": false
+ },
+ {
+  "courseId": "digital_skills",
+  "courseCode": "DS-0517",
+  "courseName": "Digital Skills",
+  "city": "Hyderabad",
+  "location": "Vidyanagar",
+  "centerCode": "0517",
+  "eligibilityText": "18-35",
+  "femaleOnly": false
+ },
+ {
+  "courseId": "tally_gst",
+  "courseCode": "TALLY-0516",
+  "courseName": "Tally Prime",
+  "city": "Hyderabad",
+  "location": "Mehdipatnam",
+  "centerCode": "0516",
+  "eligibilityText": "",
+  "femaleOnly": false
+ },
+ {
+  "courseId": "web_mobile",
+  "courseCode": "WMA-0516",
+  "courseName": "Web Mobile Application",
+  "city": "Hyderabad",
+  "location": "Mehdipatnam",
+  "centerCode": "0516",
+  "eligibilityText": "",
+  "femaleOnly": false
+ },
+ {
+  "courseId": "web_mobile",
+  "courseCode": "WMA-0509",
+  "courseName": "Web Mobile Application",
+  "city": "Pune",
+  "location": "Hadapsar, Pune",
+  "centerCode": "0509",
+  "eligibilityText": "",
+  "femaleOnly": false
+ },
+ {
+  "courseId": "ites",
+  "courseCode": "ITES-0506",
+  "courseName": "INFORMATION TECHNOLOGY ENABLED SERVICES",
+  "city": "Bengaluru",
+  "location": "Bommanahalli",
+  "centerCode": "0506",
+  "eligibilityText": "18-40",
+  "femaleOnly": false
+ },
+ {
+  "courseId": "ites",
+  "courseCode": "ITES-0501",
+  "courseName": "Information Technology Enabled Services",
+  "city": "Hyderabad",
+  "location": "Madhuranagar",
+  "centerCode": "0501",
+  "eligibilityText": "",
+  "femaleOnly": false
+ }
+]

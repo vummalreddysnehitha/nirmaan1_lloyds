@@ -30,3 +30,15 @@ export function formatMoney(value: string): string {
   const prefix = whole.slice(0, -3).replace(/\B(?=(\d{2})+(?!\d))/g, ",");
   return `${negative ? "-" : ""}₹${prefix ? `${prefix},` : ""}${last}.${fraction.padEnd(2, "0")}`;
 }
+
+export type ProgramSpending = { id: string; name: string; area: string | null; spent: string; beneficiaries: string };
+
+/** Recorded spending per program, highest first. */
+export async function getProgramSpending() {
+  const result = await pool.query<ProgramSpending>(`SELECT p.id, p.name, a.name AS area, COALESCE(sum(s.amount), 0)::text AS spent,
+      count(DISTINCT CASE WHEN s.id IS NOT NULL THEN e.beneficiary_id END)::text AS beneficiaries
+    FROM program p LEFT JOIN program_area a ON a.id = p.area_id
+    LEFT JOIN enrollment e ON e.program_id = p.id LEFT JOIN program_spending s ON s.enrollment_id = e.id
+    GROUP BY p.id, a.name ORDER BY COALESCE(sum(s.amount), 0) DESC, p.name, p.id`);
+  return result.rows;
+}

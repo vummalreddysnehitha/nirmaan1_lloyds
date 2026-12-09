@@ -5,7 +5,7 @@ import { pool } from "@/lib/db";
 import { formatMoney } from "@/lib/funding";
 import { isValidId } from "@/lib/ids";
 import { requireStaff } from "@/lib/require-staff";
-import { ColumnChart, DonutChart } from "./charts";
+import { ColumnChart, DonutChart, LineDotChart } from "./charts";
 
 type Props = { searchParams: Promise<{ program?: string; city?: string }> };
 type Summary = { beneficiaries: string; learning: string; placements: string; donors: string; spent: string };
@@ -116,15 +116,15 @@ async function DashboardContent({ searchParams }: Props) {
             <DonutChart money centerLabel={stats.donors} items={donorAmounts.rows.map((item) => ({ label: item.label, value: item.amount }))} />
             <Link href="/funding" className="text-link mt-6 inline-block text-sm">View donor details →</Link>
           </section>
-          <section className="panel panel-body">
+          <section className="panel panel-body lg:col-span-2">
             <span className="eyebrow">PROGRAM REACH</span><h2 className="mt-2 text-xl font-bold">Beneficiaries by program</h2>
-            <p className="muted mt-2 text-sm">Distinct beneficiaries with an enrollment in each program. People in multiple programs appear in each bar.</p>
-            <ColumnChart items={programBars.rows.map((item) => ({ label: item.label, value: item.count }))} />
+            <p className="muted mt-2 text-sm">Distinct beneficiaries with an enrollment in each program. People in multiple programs are counted in each program. Hover over a point to see the program.</p>
+            <LineDotChart title="Beneficiaries by program" items={programBars.rows.map((item) => ({ label: item.label, value: item.count }))} />
           </section>
-          <section className="panel panel-body">
+          <section className="panel panel-body lg:col-span-2">
             <span className="eyebrow">INVESTMENT</span><h2 className="mt-2 text-xl font-bold">Spending by program</h2>
             <p className="muted mt-2 text-sm">Actual recorded spending, not donations or budget allocations. Total for selection: {formatMoney(stats.spent)}.</p>
-            <ColumnChart money items={programBars.rows.map((item) => ({ label: item.label, value: item.amount }))} />
+            <LineDotChart title="Spending by program" money items={programBars.rows.map((item) => ({ label: item.label, value: item.amount }))} />
           </section>
           <section className="panel panel-body lg:col-span-2">
             <span className="eyebrow">LOCAL REACH</span><h2 className="mt-2 text-xl font-bold">Beneficiaries by city</h2>

@@ -4,6 +4,7 @@ import { revalidatePath } from "next/cache";
 import { redirect } from "next/navigation";
 import { pool } from "@/lib/db";
 import { requireStaff } from "@/lib/require-staff";
+import { EDUCATION_OPTIONS } from "@/lib/course-suggestions/options";
 
 export type FormState = { error: string };
 
@@ -23,6 +24,9 @@ export async function createBeneficiary(_previous: FormState, data: FormData): P
   const city = field("city");
   const governmentId = field("government_id");
   const interestsEducation = field("interests_education");
+  const gender = field("gender");
+  const educationLevel = field("education_level");
+  const isStem = field("is_stem");
   if (!name || name.length > 200 || !["person", "organization"].includes(kind)) {
     return { error: "Enter a name and select a valid beneficiary type." };
   }
@@ -45,11 +49,21 @@ export async function createBeneficiary(_previous: FormState, data: FormData): P
     return { error: "Check the contact details and enter a valid email address." };
   }
 
+  if ((gender && !["female", "male", "other"].includes(gender)) ||
+      (educationLevel && !EDUCATION_OPTIONS.some((option) => option.value === educationLevel)) ||
+      (isStem && !["yes", "no"].includes(isStem))) {
+    return { error: "Select a valid gender, education level and STEM background, or leave them blank." };
+  }
+  const person = kind === "person";
+
   const result = await pool.query<{ id: string }>(
-    `INSERT INTO beneficiary (name, beneficiary_kind, organization_type, date_of_birth, phone, email, address, city, country, government_id, interests_education)
-     VALUES ($1, $2, $3, $4, $5, $6, $7, $8, 'India', $9, $10) RETURNING id`,
+    `INSERT INTO beneficiary (name, beneficiary_kind, organization_type, date_of_birth, phone, email, address, city, country, government_id, interests_education,
+                              gender, education_level, is_stem)
+     VALUES ($1, $2, $3, $4, $5, $6, $7, $8, 'India', $9, $10, $11, $12, $13) RETURNING id`,
     [name, kind, kind === "organization" ? organizationType : null,
-      kind === "person" && dob ? dob : null, phone || null, email || null, address || null, city, governmentId, interestsEducation || null]
+      kind === "person" && dob ? dob : null, phone || null, email || null, address || null, city, governmentId, interestsEducation || null,
+      person && gender ? gender : null, person && educationLevel ? educationLevel : null,
+      person && isStem ? isStem === "yes" : null]
   );
   revalidatePath("/beneficiaries");
   redirect(`/beneficiaries/${result.rows[0].id}?created=1`);
