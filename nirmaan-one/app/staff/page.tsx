@@ -23,10 +23,12 @@ async function StaffContent() {
     <>
     <AppHeader name={session.user.name} isAdmin />
     <main className="page-shell">
+      <div className="mx-auto w-full max-w-md">
       <Link href="/beneficiaries" className="text-link text-sm">← Back to beneficiaries</Link>
       <h1 className="page-title mt-6">Create staff account</h1>
       <p className="page-intro">New accounts receive the program staff role, not the admin role.</p>
       <CreateStaffForm />
+      </div>
     </main>
     </>
   );

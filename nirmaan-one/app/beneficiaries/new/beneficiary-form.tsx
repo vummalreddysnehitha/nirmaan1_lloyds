@@ -21,7 +21,7 @@ export default function BeneficiaryForm() {
   const [isStem, setIsStem] = useState("");
 
   return (
-    <form action={action} className="panel panel-body mt-6 max-w-xl space-y-4">
+    <form action={action} className="panel panel-body mt-6 w-full space-y-4">
       <label className="block text-sm">Beneficiary type
         <select name="beneficiary_kind" value={kind} onChange={(e) => setKind(e.target.value)} className="field mt-1">
           <option value="person">Person</option>

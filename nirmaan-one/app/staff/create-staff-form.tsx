@@ -39,7 +39,7 @@ export default function CreateStaffForm() {
   }
 
   return (
-    <form onSubmit={submit} className="panel panel-body mt-6 max-w-md space-y-4">
+    <form onSubmit={submit} className="panel panel-body mt-6 w-full space-y-4">
       <label className="block">
         Name
         <input required value={name} onChange={(event) => setName(event.target.value)} className="field mt-1" />

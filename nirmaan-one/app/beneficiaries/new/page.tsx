@@ -15,10 +15,12 @@ async function Content() {
     <>
       <AppHeader name={session.user.name} isAdmin={isAdmin} current="beneficiaries" />
       <main className="page-shell">
+        <div className="mx-auto w-full max-w-xl">
         <Link href="/beneficiaries" className="text-link text-sm">← Back to beneficiaries</Link>
         <h1 className="page-title mt-6">Add beneficiary</h1>
         <p className="page-intro">Search existing beneficiaries first to help avoid duplicates. A unique ID is assigned automatically.</p>
         <BeneficiaryForm />
+        </div>
       </main>
     </>
   );
